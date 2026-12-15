@@ -1,0 +1,21 @@
+{
+  "job": "job.batch/upf-probe-2ljtw",
+  "sha256": "999a8258c62ca0c32be43a297a6ee93e1e66fb61000d531eb9a8277dbe467338",
+  "samples": {
+    "open5gs-upf1-6c74f9d68f-5vrgt": {
+      "count": 16,
+      "seids": [
+        "2895",
+        "3987"
+      ],
+      "span_s": 15.000037414
+    },
+    "open5gs-upf2-648f7f98b4-cpjxz": {
+      "count": 16,
+      "seids": [
+        "2527"
+      ],
+      "span_s": 14.998604706
+    }
+  }
+}

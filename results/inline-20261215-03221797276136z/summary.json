@@ -1,0 +1,21 @@
+{
+  "job": "job.batch/inline-9qwk2",
+  "sha256": "409cc5b95f4068127859808d79e9e383abebbed1114a0956b0bdb732aaf067b0",
+  "samples": {
+    "open5gs-upf1-6c74f9d68f-5vrgt": {
+      "count": 210,
+      "seids": [
+        "2895",
+        "3987"
+      ],
+      "span_s": 41.800218658
+    },
+    "open5gs-upf2-648f7f98b4-cpjxz": {
+      "count": 210,
+      "seids": [
+        "2527"
+      ],
+      "span_s": 41.800512742
+    }
+  }
+}

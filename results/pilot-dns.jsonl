@@ -1,0 +1,12 @@
+{"direct": "10.244.0.242", "status": 200}
+{"direct": "10.244.0.243", "status": 200}
+{"direct": "10.244.0.238", "status": 200}
+{"direct": "10.244.0.239", "status": 200}
+{"direct": "10.244.0.235", "status": 200}
+{"direct": "10.103.46.250", "status": 200}
+{"name": "upf-metrics-service.open5gs.svc", "ips": ["172.29.0.19"], "ok": {}}
+{"name": "upf-metrics-service.open5gs.svc.cluster.local.", "ips": ["172.29.0.20"], "ok": {}}
+{"name": "smf-metrics-service.open5gs.svc", "ips": ["172.29.0.21"], "ok": {}}
+{"name": "smf-metrics-service.open5gs.svc.cluster.local.", "ips": ["172.29.0.22"], "ok": {}}
+{"name": "amf-metrics-service.open5gs.svc", "ips": ["172.29.0.23"], "ok": {}}
+{"name": "amf-metrics-service.open5gs.svc.cluster.local.", "ips": ["172.29.0.24"], "ok": {}}

@@ -1,0 +1,42 @@
+[
+  {
+    "run": "pre-check-1215131456",
+    "method": "tel",
+    "stream": "d781df14-8e73-41e5-a677-613e1797deaf/2895/in",
+    "idx": 0,
+    "obs": 1797311710532341090,
+    "val": 0,
+    "received": 1797311710647999602,
+    "serial_id": 1
+  },
+  {
+    "run": "pre-check-1215131456",
+    "method": "tel",
+    "stream": "d781df14-8e73-41e5-a677-613e1797deaf/2895/in",
+    "idx": 1,
+    "obs": 1797311710533341090,
+    "val": 1,
+    "received": 1797311710845044332,
+    "serial_id": 3
+  },
+  {
+    "run": "pre-check-1215131456",
+    "method": "tel",
+    "stream": "d781df14-8e73-41e5-a677-613e1797deaf/2895/in",
+    "idx": 3,
+    "obs": 1797311710535341090,
+    "val": 3,
+    "received": 1797311710744910427,
+    "serial_id": 2
+  },
+  {
+    "run": "pre-check-1215131456",
+    "method": "tel",
+    "stream": "d781df14-8e73-41e5-a677-613e1797deaf/2895/in",
+    "idx": 4,
+    "obs": 1797311710536341090,
+    "val": 4,
+    "received": 1797311710845044332,
+    "serial_id": 4
+  }
+]

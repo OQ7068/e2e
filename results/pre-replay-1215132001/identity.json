@@ -1,0 +1,35 @@
+{
+  "ueransim-ue1": {
+    "pod": "ueransim-ue1-5658fccf9b-cnbr9",
+    "uid": "4a63ea46-b565-4e38-ae88-d684dab72cbe",
+    "ip": "10.244.1.50",
+    "containers": {
+      "blackbox-sidecar": "c9da46c903dbc103460cdb0245c5d8f70ff1fcc91d8f5f60a1a23dc82906777e",
+      "ue": "b982eed3ce088a0dea07984cbcfb9984efae0fcd6427f05f2010f33682f2bceb"
+    }
+  },
+  "open5gs-upf1": {
+    "pod": "open5gs-upf1-6c74f9d68f-5vrgt",
+    "uid": "d781df14-8e73-41e5-a677-613e1797deaf",
+    "ip": "10.244.0.242",
+    "containers": {
+      "upf": "97211aec9c8371aa1c2c1d3a468ccf8014b1fd19abc22439c4f10cf784694195"
+    }
+  },
+  "open5gs-upf2": {
+    "pod": "open5gs-upf2-648f7f98b4-cpjxz",
+    "uid": "18b4b6e2-02d1-48eb-a8a9-2b05b14b28f2",
+    "ip": "10.244.0.243",
+    "containers": {
+      "upf": "fbdba80a1f533b913506d0cd46799c60f718e77501d5cc9717b35d2f385d84e6"
+    }
+  },
+  "iperf3-server": {
+    "pod": "iperf3-server-76d59b48d9-5ql8x",
+    "uid": "9fa1b7f1-ff7a-487a-bfb4-cd8d14027251",
+    "ip": "10.244.1.48",
+    "containers": {
+      "iperf3": "9636e4f119fb3f473320b9bcad508011e88e3735878586f7f34a098c68e25fc6"
+    }
+  }
+}

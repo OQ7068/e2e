@@ -1,0 +1,30 @@
+# Replacement for the open5gs-service job in monitor/config/prometheus.yaml.
+# Not applied. Preserve the original instance label for monitor namespace targets.
+- job_name: open5gs-service
+  scrape_interval: 5s
+  scrape_timeout: 4s
+  kubernetes_sd_configs:
+    - role: endpoints
+      namespaces:
+        names: [open5gs, monitor]
+  relabel_configs:
+    - source_labels: [__meta_kubernetes_service_annotation_prometheus_io_scrape, __meta_kubernetes_endpoint_ready]
+      regex: "true;true"
+      action: keep
+    - source_labels: [__meta_kubernetes_service_annotation_prometheus_io_port]
+      target_label: __tmp_expected_port
+    - source_labels: [__address__]
+      regex: ".+:([0-9]+)"
+      target_label: __tmp_actual_port
+      replacement: "$1"
+    - source_labels: [__tmp_actual_port]
+      target_label: __tmp_expected_port
+      action: keepequal
+    - source_labels: [__meta_kubernetes_namespace, __meta_kubernetes_service_name, __tmp_expected_port]
+      regex: "monitor;(.+);([0-9]+)"
+      target_label: instance
+      replacement: "$1.monitor.svc:$2"
+    - source_labels: [__meta_kubernetes_namespace, __meta_kubernetes_pod_name]
+      regex: "open5gs;(.+)"
+      target_label: pod
+      replacement: "$1"

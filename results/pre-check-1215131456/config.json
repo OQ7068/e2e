@@ -1,0 +1,50 @@
+{
+  "mode": "check",
+  "run": "pre-check-1215131456",
+  "period": 5,
+  "policy": {
+    "stream_dir": "./streams",
+    "time_col": "timestamp",
+    "value_col": "value",
+    "anomaly_col": "anomaly",
+    "epsilon": 1e-06,
+    "ema_alpha": 0.95,
+    "threshold_beta": 0.95,
+    "warmup_points": 100,
+    "gamma": 6.0,
+    "zeta": 0.5,
+    "d0": 0.05,
+    "delta_calm": 0.05,
+    "L_calm": 5,
+    "heartbeat_active_ratio": 0.5,
+    "weights": {
+      "wI": 0.3,
+      "wD": 0.35,
+      "wB": 0.35
+    },
+    "kappa": 0.85,
+    "sla_limit": 800000.0,
+    "sla_direction": "lower",
+    "lambda_max": 3.0,
+    "lambda_min": 1.0,
+    "heartbeat_min": 8,
+    "heartbeat_max": 18,
+    "heartbeat_active_max": 9,
+    "rho_active": 1.2,
+    "rho_stable": 1.8,
+    "deadband_ratio": 0.0
+  },
+  "step": 250000000,
+  "n": 400,
+  "upf": "10.244.0.242",
+  "seid": "2895",
+  "stream": "d781df14-8e73-41e5-a677-613e1797deaf/2895/in",
+  "methods": [
+    "tel"
+  ],
+  "start": 1797311710532341090,
+  "until": 1797311716532341090,
+  "ips": {
+    "tel": "10.244.1.73"
+  }
+}

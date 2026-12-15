@@ -1,0 +1,56 @@
+{
+  "apiVersion": "batch/v1",
+  "kind": "Job",
+  "metadata": {
+    "generateName": "upf-probe-",
+    "namespace": "telsift-exp"
+  },
+  "spec": {
+    "backoffLimit": 0,
+    "activeDeadlineSeconds": 60,
+    "ttlSecondsAfterFinished": 300,
+    "template": {
+      "spec": {
+        "restartPolicy": "Never",
+        "automountServiceAccountToken": false,
+        "enableServiceLinks": false,
+        "securityContext": {
+          "seccompProfile": {
+            "type": "RuntimeDefault"
+          }
+        },
+        "containers": [
+          {
+            "name": "probe",
+            "image": "your-registry/monarch-kpi-calculator:latest",
+            "imagePullPolicy": "Never",
+            "command": [
+              "python3",
+              "-B",
+              "-c",
+              "\"\"\"Short read-only N3 probe. Runs inside the Job without API access.\"\"\"\nimport json, re, sys, time, urllib.request\n\nclient = urllib.request.build_opener(urllib.request.ProxyHandler({}))\npattern = re.compile(r'^fivegs_ep_n3_gtp_(in|out)datavolumen3upf_seid\\{seid=\"([^\"]+)\"\\}\\s+(\\S+)')\ntargets = json.loads(sys.argv[1])\nstart = time.monotonic()\nfor seq in range(16):\n    time.sleep(max(0, start + seq - time.monotonic()))\n    for target in targets:\n        before = time.time_ns()\n        with client.open('http://' + target['ip'] + ':9090/metrics', timeout=2) as response:\n            lines = response.read().decode().splitlines()\n        after = time.time_ns()\n        values = [m.groups() for line in lines if (m := pattern.match(line))]\n        print(json.dumps(dict(target, seq=seq, start_ns=before, end_ns=after, counters=values)), flush=True)\n        if not values:\n            raise RuntimeError('No matching SEID counters')\n",
+              "[{\"pod\": \"open5gs-upf1-6c74f9d68f-5vrgt\", \"uid\": \"d781df14-8e73-41e5-a677-613e1797deaf\", \"ip\": \"10.244.0.242\", \"restarts\": [0]}, {\"pod\": \"open5gs-upf2-648f7f98b4-cpjxz\", \"uid\": \"18b4b6e2-02d1-48eb-a8a9-2b05b14b28f2\", \"ip\": \"10.244.0.243\", \"restarts\": [0]}]"
+            ],
+            "securityContext": {
+              "runAsNonRoot": true,
+              "runAsUser": 65534,
+              "allowPrivilegeEscalation": false,
+              "readOnlyRootFilesystem": true,
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              }
+            },
+            "resources": {
+              "limits": {
+                "cpu": "200m",
+                "memory": "96Mi"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

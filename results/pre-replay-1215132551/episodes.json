@@ -1,0 +1,45 @@
+{
+  "episodes": [
+    {
+      "begin": 100,
+      "end": 105,
+      "idx": 100,
+      "already_exported": true,
+      "delay_steps": 0,
+      "duration_ms": 1250.289753
+    },
+    {
+      "begin": 120,
+      "end": 125,
+      "idx": 120,
+      "already_exported": true,
+      "delay_steps": 0,
+      "duration_ms": 1249.983917
+    },
+    {
+      "begin": 136,
+      "end": 141,
+      "idx": 136,
+      "already_exported": true,
+      "delay_steps": 0,
+      "duration_ms": 1249.943399
+    },
+    {
+      "begin": 144,
+      "end": 149,
+      "idx": 144,
+      "already_exported": true,
+      "delay_steps": 0,
+      "duration_ms": 1250.696592
+    },
+    {
+      "begin": 152,
+      "end": 157,
+      "idx": 152,
+      "already_exported": true,
+      "delay_steps": 0,
+      "duration_ms": 1249.973341
+    }
+  ],
+  "open_at_cutoff": false
+}

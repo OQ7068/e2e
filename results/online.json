@@ -1,0 +1,118 @@
+{
+  "s1": {
+    "inputs": 7000,
+    "kept": 1377,
+    "deferred": 131,
+    "commits": 315,
+    "guard": 1427,
+    "mismatches": 0
+  },
+  "lower_restart": {
+    "inputs": 104,
+    "kept": 104,
+    "deferred": 0,
+    "commits": 2,
+    "guard": 24,
+    "mismatches": 0
+  },
+  "lower_cutoff": {
+    "inputs": 104,
+    "kept": 101,
+    "deferred": 0,
+    "commits": 0,
+    "guard": 21,
+    "mismatches": 0
+  },
+  "lower_ties": {
+    "inputs": 139,
+    "kept": 105,
+    "deferred": 0,
+    "commits": 1,
+    "guard": 28,
+    "mismatches": 0
+  },
+  "lower_random": {
+    "inputs": 5100,
+    "kept": 2717,
+    "deferred": 327,
+    "commits": 1033,
+    "guard": 2301,
+    "mismatches": 0
+  },
+  "upper_restart": {
+    "inputs": 104,
+    "kept": 102,
+    "deferred": 0,
+    "commits": 0,
+    "guard": 23,
+    "mismatches": 0
+  },
+  "upper_cutoff": {
+    "inputs": 104,
+    "kept": 101,
+    "deferred": 0,
+    "commits": 0,
+    "guard": 22,
+    "mismatches": 0
+  },
+  "upper_ties": {
+    "inputs": 139,
+    "kept": 105,
+    "deferred": 0,
+    "commits": 0,
+    "guard": 28,
+    "mismatches": 0
+  },
+  "upper_random": {
+    "inputs": 5100,
+    "kept": 2800,
+    "deferred": 347,
+    "commits": 1071,
+    "guard": 2356,
+    "mismatches": 0
+  },
+  "controller_cpu": {
+    "full": {
+      "median_us": 0.01938185714285714,
+      "runs_us": [
+        0.019208142857142858,
+        0.019695857142857143,
+        0.01971457142857143,
+        0.01938185714285714,
+        0.019567,
+        0.019045285714285716,
+        0.01914828571428571,
+        0.019589285714285715,
+        0.019012428571428572
+      ]
+    },
+    "guarded": {
+      "median_us": 0.06575685714285714,
+      "runs_us": [
+        0.06756657142857142,
+        0.06650071428571427,
+        0.06553199999999999,
+        0.06575685714285714,
+        0.065616,
+        0.066498,
+        0.065484,
+        0.06411428571428571,
+        0.06721114285714286
+      ]
+    },
+    "telsift": {
+      "median_us": 1.1390877142857143,
+      "runs_us": [
+        1.1390877142857143,
+        1.1418545714285715,
+        1.131094,
+        1.1343562857142857,
+        1.1333028571428572,
+        1.1507442857142858,
+        1.1590835714285714,
+        1.1522532857142858,
+        1.120997
+      ]
+    }
+  }
+}

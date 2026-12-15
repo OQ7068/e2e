@@ -1,0 +1,116 @@
+[
+  {
+    "stream": [
+      "open5gs-upf1-6c74f9d68f-5vrgt",
+      "2895",
+      "in"
+    ],
+    "segment": 0,
+    "inputs": 209,
+    "nonzero": 47,
+    "peak_raw_per_sec": 4444.17,
+    "kept": [
+      209,
+      53,
+      118
+    ],
+    "deferred": 0,
+    "commits": 4,
+    "mismatches": 0
+  },
+  {
+    "stream": [
+      "open5gs-upf1-6c74f9d68f-5vrgt",
+      "2895",
+      "out"
+    ],
+    "segment": 0,
+    "inputs": 209,
+    "nonzero": 47,
+    "peak_raw_per_sec": 4422.85,
+    "kept": [
+      209,
+      51,
+      117
+    ],
+    "deferred": 0,
+    "commits": 4,
+    "mismatches": 0
+  },
+  {
+    "stream": [
+      "open5gs-upf1-6c74f9d68f-5vrgt",
+      "3987",
+      "in"
+    ],
+    "segment": 0,
+    "inputs": 209,
+    "nonzero": 0,
+    "peak_raw_per_sec": 0.0,
+    "kept": [
+      209,
+      42,
+      112
+    ],
+    "deferred": 0,
+    "commits": 0,
+    "mismatches": 0
+  },
+  {
+    "stream": [
+      "open5gs-upf1-6c74f9d68f-5vrgt",
+      "3987",
+      "out"
+    ],
+    "segment": 0,
+    "inputs": 209,
+    "nonzero": 0,
+    "peak_raw_per_sec": 0.0,
+    "kept": [
+      209,
+      42,
+      112
+    ],
+    "deferred": 0,
+    "commits": 0,
+    "mismatches": 0
+  },
+  {
+    "stream": [
+      "open5gs-upf2-648f7f98b4-cpjxz",
+      "2527",
+      "in"
+    ],
+    "segment": 0,
+    "inputs": 209,
+    "nonzero": 9,
+    "peak_raw_per_sec": 281.04,
+    "kept": [
+      209,
+      51,
+      118
+    ],
+    "deferred": 0,
+    "commits": 4,
+    "mismatches": 0
+  },
+  {
+    "stream": [
+      "open5gs-upf2-648f7f98b4-cpjxz",
+      "2527",
+      "out"
+    ],
+    "segment": 0,
+    "inputs": 209,
+    "nonzero": 9,
+    "peak_raw_per_sec": 281.38,
+    "kept": [
+      209,
+      52,
+      118
+    ],
+    "deferred": 0,
+    "commits": 4,
+    "mismatches": 0
+  }
+]

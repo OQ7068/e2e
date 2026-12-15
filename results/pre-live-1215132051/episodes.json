@@ -1,0 +1,141 @@
+{
+  "episodes": [
+    {
+      "begin": 100,
+      "end": 105,
+      "idx": 100,
+      "already_exported": true,
+      "delay_steps": 0,
+      "duration_ms": 1250.088886
+    },
+    {
+      "begin": 120,
+      "end": 125,
+      "idx": 120,
+      "already_exported": true,
+      "delay_steps": 0,
+      "duration_ms": 1249.988333
+    },
+    {
+      "begin": 136,
+      "end": 141,
+      "idx": 136,
+      "already_exported": true,
+      "delay_steps": 0,
+      "duration_ms": 1249.927136
+    },
+    {
+      "begin": 144,
+      "end": 149,
+      "idx": 144,
+      "already_exported": true,
+      "delay_steps": 0,
+      "duration_ms": 1249.942759
+    },
+    {
+      "begin": 152,
+      "end": 157,
+      "idx": 152,
+      "already_exported": true,
+      "delay_steps": 0,
+      "duration_ms": 1249.972958
+    },
+    {
+      "begin": 160,
+      "end": 165,
+      "idx": 160,
+      "already_exported": true,
+      "delay_steps": 0,
+      "duration_ms": 1250.067599
+    },
+    {
+      "begin": 168,
+      "end": 180,
+      "idx": 176,
+      "already_exported": false,
+      "delay_steps": 4,
+      "duration_ms": 3000.086126,
+      "first_hit_ns": 1797312110644165601,
+      "before_hit": 0.9656586455636478,
+      "after_hit": 0.8076396467932166,
+      "after_without_marker": 1.432741642464094,
+      "same_poll_new_indices": [
+        176,
+        180
+      ]
+    },
+    {
+      "begin": 184,
+      "end": 189,
+      "idx": 188,
+      "already_exported": false,
+      "delay_steps": 1,
+      "duration_ms": 1249.90299,
+      "first_hit_ns": 1797312112891311741,
+      "before_hit": 2.626459318235302,
+      "after_hit": 1.9681015865024802,
+      "after_without_marker": 1.697832529218098,
+      "same_poll_new_indices": [
+        188,
+        189
+      ]
+    },
+    {
+      "begin": 192,
+      "end": 204,
+      "idx": 192,
+      "already_exported": true,
+      "delay_steps": 0,
+      "duration_ms": 2999.850431
+    },
+    {
+      "begin": 220,
+      "end": 228,
+      "idx": 220,
+      "already_exported": true,
+      "delay_steps": 0,
+      "duration_ms": 2000.136533
+    },
+    {
+      "begin": 252,
+      "end": 300,
+      "idx": 268,
+      "already_exported": false,
+      "delay_steps": 32,
+      "duration_ms": 11999.917139,
+      "first_hit_ns": 1797312140639535085,
+      "before_hit": 6.037225579547488,
+      "after_hit": 8.358618041530141,
+      "after_without_marker": 8.506368643173104,
+      "same_poll_new_indices": [
+        268,
+        300
+      ]
+    },
+    {
+      "begin": 320,
+      "end": 325,
+      "idx": 325,
+      "already_exported": false,
+      "delay_steps": 0,
+      "duration_ms": 1249.758654
+    },
+    {
+      "begin": 332,
+      "end": 337,
+      "idx": 332,
+      "already_exported": true,
+      "delay_steps": 0,
+      "duration_ms": 1249.957264
+    },
+    {
+      "begin": 340,
+      "end": 345,
+      "idx": 340,
+      "already_exported": true,
+      "delay_steps": 0,
+      "duration_ms": 1249.962374
+    }
+  ],
+  "open_at_cutoff": false
+}

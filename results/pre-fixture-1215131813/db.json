@@ -1,0 +1,3052 @@
+[
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 0,
+    "obs": 1797311907084056206,
+    "val": 14299885.02,
+    "received": 1797311907089101498,
+    "serial_id": 938
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1,
+    "obs": 1797311907094049162,
+    "val": 12632215.43,
+    "received": 1797311907094282031,
+    "serial_id": 939
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 2,
+    "obs": 1797311907104048402,
+    "val": 13006318.13,
+    "received": 1797311907104279599,
+    "serial_id": 940
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 3,
+    "obs": 1797311907114048861,
+    "val": 14464735.96,
+    "received": 1797311907114273121,
+    "serial_id": 941
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 4,
+    "obs": 1797311907124058040,
+    "val": 12026691.43,
+    "received": 1797311907124260000,
+    "serial_id": 942
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 5,
+    "obs": 1797311907134049643,
+    "val": 13703031.83,
+    "received": 1797311907134251566,
+    "serial_id": 943
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 6,
+    "obs": 1797311907144047465,
+    "val": 14706644.32,
+    "received": 1797311907144222354,
+    "serial_id": 944
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 7,
+    "obs": 1797311907154048844,
+    "val": 12590407.1,
+    "received": 1797311907154232382,
+    "serial_id": 945
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 8,
+    "obs": 1797311907164058783,
+    "val": 13369536.8,
+    "received": 1797311907164209508,
+    "serial_id": 946
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 9,
+    "obs": 1797311907174049183,
+    "val": 13877398.08,
+    "received": 1797311907174222040,
+    "serial_id": 947
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 10,
+    "obs": 1797311907184049246,
+    "val": 12054789.8,
+    "received": 1797311907184205900,
+    "serial_id": 948
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 11,
+    "obs": 1797311907194049690,
+    "val": 13525201.36,
+    "received": 1797311907194218556,
+    "serial_id": 949
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 12,
+    "obs": 1797311907204051768,
+    "val": 13850309.55,
+    "received": 1797311907204316595,
+    "serial_id": 950
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 13,
+    "obs": 1797311907214049357,
+    "val": 11563351.63,
+    "received": 1797311907214280825,
+    "serial_id": 951
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 14,
+    "obs": 1797311907224047958,
+    "val": 13958627.17,
+    "received": 1797311907224184260,
+    "serial_id": 952
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 15,
+    "obs": 1797311907234048686,
+    "val": 14357240.25,
+    "received": 1797311907234249882,
+    "serial_id": 953
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 16,
+    "obs": 1797311907244048105,
+    "val": 12167632.22,
+    "received": 1797311907244189049,
+    "serial_id": 954
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 17,
+    "obs": 1797311907254049766,
+    "val": 13107766.62,
+    "received": 1797311907254246395,
+    "serial_id": 955
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 18,
+    "obs": 1797311907264053810,
+    "val": 13269348.45,
+    "received": 1797311907264283966,
+    "serial_id": 956
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 19,
+    "obs": 1797311907274048634,
+    "val": 12102303.67,
+    "received": 1797311907274243402,
+    "serial_id": 957
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 20,
+    "obs": 1797311907284047588,
+    "val": 12563523.84,
+    "received": 1797311907284153871,
+    "serial_id": 958
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 21,
+    "obs": 1797311907294049316,
+    "val": 12563523.84,
+    "received": 1797311907294240112,
+    "serial_id": 959
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 22,
+    "obs": 1797311907304047762,
+    "val": 12744295.19,
+    "received": 1797311907304181779,
+    "serial_id": 960
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 23,
+    "obs": 1797311907314050332,
+    "val": 13968961.28,
+    "received": 1797311907314215100,
+    "serial_id": 961
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 24,
+    "obs": 1797311907324048275,
+    "val": 13968961.28,
+    "received": 1797311907324213611,
+    "serial_id": 962
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 25,
+    "obs": 1797311907334048096,
+    "val": 12770396.16,
+    "received": 1797311907334170747,
+    "serial_id": 963
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 26,
+    "obs": 1797311907344062308,
+    "val": 13702919.98,
+    "received": 1797311907344312159,
+    "serial_id": 964
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 27,
+    "obs": 1797311907354052409,
+    "val": 13562264.23,
+    "received": 1797311907354169491,
+    "serial_id": 965
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 28,
+    "obs": 1797311907364047708,
+    "val": 12049326.02,
+    "received": 1797311907364216223,
+    "serial_id": 966
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 29,
+    "obs": 1797311907374048365,
+    "val": 13520310.99,
+    "received": 1797311907374189158,
+    "serial_id": 967
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 30,
+    "obs": 1797311907384047912,
+    "val": 14086352.05,
+    "received": 1797311907384186078,
+    "serial_id": 968
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 31,
+    "obs": 1797311907394047911,
+    "val": 12439227,
+    "received": 1797311907394189245,
+    "serial_id": 969
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 32,
+    "obs": 1797311907404047751,
+    "val": 14013006.34,
+    "received": 1797311907404172472,
+    "serial_id": 970
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 33,
+    "obs": 1797311907414053339,
+    "val": 13684484.69,
+    "received": 1797311907414289038,
+    "serial_id": 971
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 34,
+    "obs": 1797311907424053861,
+    "val": 12249279.31,
+    "received": 1797311907424384401,
+    "serial_id": 972
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 35,
+    "obs": 1797311907434051721,
+    "val": 14173752.99,
+    "received": 1797311907434369142,
+    "serial_id": 973
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 36,
+    "obs": 1797311907444069803,
+    "val": 12964273.56,
+    "received": 1797311907444384866,
+    "serial_id": 974
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 37,
+    "obs": 1797311907454050132,
+    "val": 12780062.92,
+    "received": 1797311907454272572,
+    "serial_id": 975
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 38,
+    "obs": 1797311907464055128,
+    "val": 13589663.87,
+    "received": 1797311907464279013,
+    "serial_id": 976
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 39,
+    "obs": 1797311907474064660,
+    "val": 13473323.16,
+    "received": 1797311907474573977,
+    "serial_id": 977
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 40,
+    "obs": 1797311907484054661,
+    "val": 12192847.73,
+    "received": 1797311907484367796,
+    "serial_id": 978
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 41,
+    "obs": 1797311907494049544,
+    "val": 13684827.84,
+    "received": 1797311907494241840,
+    "serial_id": 979
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 42,
+    "obs": 1797311907504049133,
+    "val": 12884222.53,
+    "received": 1797311907504253285,
+    "serial_id": 980
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 43,
+    "obs": 1797311907514052742,
+    "val": 12682218.08,
+    "received": 1797311907514252906,
+    "serial_id": 981
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 44,
+    "obs": 1797311907524050212,
+    "val": 12946424.16,
+    "received": 1797311907524182290,
+    "serial_id": 982
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 45,
+    "obs": 1797311907534051247,
+    "val": 12922385.46,
+    "received": 1797311907534200529,
+    "serial_id": 983
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 46,
+    "obs": 1797311907544050875,
+    "val": 12054815.85,
+    "received": 1797311907544237042,
+    "serial_id": 984
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 47,
+    "obs": 1797311907554049787,
+    "val": 13965827.17,
+    "received": 1797311907554234400,
+    "serial_id": 985
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 48,
+    "obs": 1797311907564050551,
+    "val": 12619438.62,
+    "received": 1797311907564192279,
+    "serial_id": 986
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 49,
+    "obs": 1797311907574050114,
+    "val": 12722174.4,
+    "received": 1797311907574267789,
+    "serial_id": 987
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 50,
+    "obs": 1797311907584049061,
+    "val": 13587984.92,
+    "received": 1797311907584198428,
+    "serial_id": 988
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 51,
+    "obs": 1797311907594049481,
+    "val": 12583441.95,
+    "received": 1797311907594220817,
+    "serial_id": 989
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 52,
+    "obs": 1797311907604048918,
+    "val": 13338868.15,
+    "received": 1797311907604171237,
+    "serial_id": 990
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 53,
+    "obs": 1797311907614050322,
+    "val": 13578113.37,
+    "received": 1797311907614242159,
+    "serial_id": 991
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 54,
+    "obs": 1797311907624051740,
+    "val": 12150098.68,
+    "received": 1797311907624235202,
+    "serial_id": 992
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 55,
+    "obs": 1797311907634053608,
+    "val": 13080418.95,
+    "received": 1797311907634257902,
+    "serial_id": 993
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 56,
+    "obs": 1797311907644055024,
+    "val": 13404680.36,
+    "received": 1797311907644297829,
+    "serial_id": 994
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 57,
+    "obs": 1797311907654056374,
+    "val": 11956535.87,
+    "received": 1797311907654332353,
+    "serial_id": 995
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 58,
+    "obs": 1797311907664053955,
+    "val": 12292606.68,
+    "received": 1797311907664289919,
+    "serial_id": 996
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 59,
+    "obs": 1797311907674056566,
+    "val": 13698465.69,
+    "received": 1797311907674262400,
+    "serial_id": 997
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 60,
+    "obs": 1797311907684052057,
+    "val": 11869281.44,
+    "received": 1797311907684220238,
+    "serial_id": 998
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 61,
+    "obs": 1797311907694055776,
+    "val": 13970109.52,
+    "received": 1797311907694303877,
+    "serial_id": 999
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 62,
+    "obs": 1797311907704056014,
+    "val": 13251220.82,
+    "received": 1797311907704289057,
+    "serial_id": 1000
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 63,
+    "obs": 1797311907714054249,
+    "val": 11038035.27,
+    "received": 1797311907714246138,
+    "serial_id": 1001
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 64,
+    "obs": 1797311907724049973,
+    "val": 12512817.07,
+    "received": 1797311907724237744,
+    "serial_id": 1002
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 65,
+    "obs": 1797311907734052505,
+    "val": 12978057.63,
+    "received": 1797311907734229329,
+    "serial_id": 1003
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 66,
+    "obs": 1797311907744050912,
+    "val": 11626491.13,
+    "received": 1797311907744195496,
+    "serial_id": 1004
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 67,
+    "obs": 1797311907754053709,
+    "val": 13081013.74,
+    "received": 1797311907754275171,
+    "serial_id": 1005
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 68,
+    "obs": 1797311907764052616,
+    "val": 13391367,
+    "received": 1797311907764278767,
+    "serial_id": 1006
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 69,
+    "obs": 1797311907774053874,
+    "val": 11531434.69,
+    "received": 1797311907774267040,
+    "serial_id": 1007
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 70,
+    "obs": 1797311907784049855,
+    "val": 13381287.32,
+    "received": 1797311907784229744,
+    "serial_id": 1008
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 71,
+    "obs": 1797311907794049334,
+    "val": 12443328.99,
+    "received": 1797311907794203323,
+    "serial_id": 1009
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 72,
+    "obs": 1797311907804049309,
+    "val": 11547352.04,
+    "received": 1797311907804202141,
+    "serial_id": 1010
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 73,
+    "obs": 1797311907814049969,
+    "val": 12189066.47,
+    "received": 1797311907814274879,
+    "serial_id": 1011
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 74,
+    "obs": 1797311907824047744,
+    "val": 12001127.31,
+    "received": 1797311907824220299,
+    "serial_id": 1012
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 75,
+    "obs": 1797311907834047982,
+    "val": 12278694.98,
+    "received": 1797311907834215776,
+    "serial_id": 1013
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 76,
+    "obs": 1797311907844046896,
+    "val": 13697582.33,
+    "received": 1797311907844274234,
+    "serial_id": 1014
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 77,
+    "obs": 1797311907854048434,
+    "val": 12864560.47,
+    "received": 1797311907854282690,
+    "serial_id": 1015
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 78,
+    "obs": 1797311907864049049,
+    "val": 12354933.46,
+    "received": 1797311907864219797,
+    "serial_id": 1016
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 79,
+    "obs": 1797311907874050380,
+    "val": 14049352.11,
+    "received": 1797311907874260118,
+    "serial_id": 1017
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 80,
+    "obs": 1797311907884048140,
+    "val": 12269440.77,
+    "received": 1797311907884222395,
+    "serial_id": 1018
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 81,
+    "obs": 1797311907894049525,
+    "val": 12627431.19,
+    "received": 1797311907894222080,
+    "serial_id": 1019
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 82,
+    "obs": 1797311907904047567,
+    "val": 13506849.18,
+    "received": 1797311907904215490,
+    "serial_id": 1020
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 83,
+    "obs": 1797311907914050251,
+    "val": 11954234.57,
+    "received": 1797311907914215468,
+    "serial_id": 1021
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 84,
+    "obs": 1797311907924062168,
+    "val": 12790916.83,
+    "received": 1797311907924310536,
+    "serial_id": 1022
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 85,
+    "obs": 1797311907934055428,
+    "val": 12916426.51,
+    "received": 1797311907934229880,
+    "serial_id": 1023
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 86,
+    "obs": 1797311907944048771,
+    "val": 11944923.84,
+    "received": 1797311907944187491,
+    "serial_id": 1024
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 87,
+    "obs": 1797311907954071350,
+    "val": 13030486.71,
+    "received": 1797311907954341049,
+    "serial_id": 1025
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 88,
+    "obs": 1797311907964050466,
+    "val": 13225873,
+    "received": 1797311907964242097,
+    "serial_id": 1026
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 89,
+    "obs": 1797311907974065755,
+    "val": 11751593.25,
+    "received": 1797311907974312952,
+    "serial_id": 1027
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 90,
+    "obs": 1797311907984053329,
+    "val": 12945791.25,
+    "received": 1797311907984378533,
+    "serial_id": 1028
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 91,
+    "obs": 1797311907994055563,
+    "val": 13192746.87,
+    "received": 1797311907994400311,
+    "serial_id": 1029
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 92,
+    "obs": 1797311908004051902,
+    "val": 11699907.77,
+    "received": 1797311908004322273,
+    "serial_id": 1030
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 93,
+    "obs": 1797311908014050982,
+    "val": 11956499.6,
+    "received": 1797311908014329922,
+    "serial_id": 1031
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 94,
+    "obs": 1797311908024051869,
+    "val": 13361788.06,
+    "received": 1797311908024293114,
+    "serial_id": 1032
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 95,
+    "obs": 1797311908034049955,
+    "val": 11632399.58,
+    "received": 1797311908034321402,
+    "serial_id": 1033
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 96,
+    "obs": 1797311908044048537,
+    "val": 13224176.24,
+    "received": 1797311908044224979,
+    "serial_id": 1034
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 97,
+    "obs": 1797311908054062422,
+    "val": 13225356.94,
+    "received": 1797311908054262521,
+    "serial_id": 1035
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 98,
+    "obs": 1797311908064047687,
+    "val": 11954944.79,
+    "received": 1797311908064213905,
+    "serial_id": 1036
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 99,
+    "obs": 1797311908074069532,
+    "val": 13343405.29,
+    "received": 1797311908074302808,
+    "serial_id": 1037
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 101,
+    "obs": 1797311908094049996,
+    "val": 11977752.54,
+    "received": 1797311908094207761,
+    "serial_id": 1038
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 110,
+    "obs": 1797311908184053367,
+    "val": 12468426.08,
+    "received": 1797311908184386121,
+    "serial_id": 1039
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 113,
+    "obs": 1797311908214050171,
+    "val": 12354604.4,
+    "received": 1797311908214344267,
+    "serial_id": 1040
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 114,
+    "obs": 1797311908224051566,
+    "val": 13484969.02,
+    "received": 1797311908224272699,
+    "serial_id": 1041
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 118,
+    "obs": 1797311908264047174,
+    "val": 12005993.98,
+    "received": 1797311908314429142,
+    "serial_id": 1042
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 123,
+    "obs": 1797311908314168043,
+    "val": 13138631.32,
+    "received": 1797311908314429142,
+    "serial_id": 1043
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 130,
+    "obs": 1797311908384138356,
+    "val": 11913267.02,
+    "received": 1797311908384577365,
+    "serial_id": 1044
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 135,
+    "obs": 1797311908434054155,
+    "val": 13485660.99,
+    "received": 1797311908434434029,
+    "serial_id": 1045
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 136,
+    "obs": 1797311908444079862,
+    "val": 12277368.2,
+    "received": 1797311908444268831,
+    "serial_id": 1046
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 142,
+    "obs": 1797311908504048026,
+    "val": 11147952.98,
+    "received": 1797311908564388617,
+    "serial_id": 1048
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 145,
+    "obs": 1797311908534144989,
+    "val": 12231999.8,
+    "received": 1797311908534472593,
+    "serial_id": 1047
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 148,
+    "obs": 1797311908564060036,
+    "val": 12540491.06,
+    "received": 1797311908564388617,
+    "serial_id": 1049
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 149,
+    "obs": 1797311908574048784,
+    "val": 13901710.74,
+    "received": 1797311908574309959,
+    "serial_id": 1050
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 158,
+    "obs": 1797311908664047234,
+    "val": 12766318.14,
+    "received": 1797311908664335347,
+    "serial_id": 1051
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 167,
+    "obs": 1797311908754061267,
+    "val": 13197404.63,
+    "received": 1797311908754415348,
+    "serial_id": 1052
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 176,
+    "obs": 1797311908844059539,
+    "val": 12071178.1,
+    "received": 1797311908844381988,
+    "serial_id": 1053
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 178,
+    "obs": 1797311908864046415,
+    "val": 14189248.87,
+    "received": 1797311908924369442,
+    "serial_id": 1054
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 184,
+    "obs": 1797311908924052105,
+    "val": 13336975.15,
+    "received": 1797311908924369442,
+    "serial_id": 1055
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 187,
+    "obs": 1797311908954064805,
+    "val": 14175856.24,
+    "received": 1797311908954410780,
+    "serial_id": 1056
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 196,
+    "obs": 1797311909044072739,
+    "val": 13597118.78,
+    "received": 1797311909044381172,
+    "serial_id": 1057
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 200,
+    "obs": 1797311909084047191,
+    "val": 11905027.83,
+    "received": 1797311909194452264,
+    "serial_id": 1059
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 205,
+    "obs": 1797311909134048157,
+    "val": 13808312.92,
+    "received": 1797311909134379312,
+    "serial_id": 1058
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 211,
+    "obs": 1797311909194048143,
+    "val": 11979527.32,
+    "received": 1797311909194452264,
+    "serial_id": 1060
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 213,
+    "obs": 1797311909214047707,
+    "val": 13723554.31,
+    "received": 1797311909214350743,
+    "serial_id": 1061
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 222,
+    "obs": 1797311909304046572,
+    "val": 13325621.24,
+    "received": 1797311909304379557,
+    "serial_id": 1062
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 231,
+    "obs": 1797311909394056916,
+    "val": 12676629.06,
+    "received": 1797311909394435266,
+    "serial_id": 1063
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 235,
+    "obs": 1797311909434088692,
+    "val": 11401057.55,
+    "received": 1797311909434375634,
+    "serial_id": 1064
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 236,
+    "obs": 1797311909444053705,
+    "val": 12645331.15,
+    "received": 1797311909444295030,
+    "serial_id": 1065
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 241,
+    "obs": 1797311909494084123,
+    "val": 11351289.21,
+    "received": 1797311909494396744,
+    "serial_id": 1066
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 242,
+    "obs": 1797311909504052654,
+    "val": 13384617.32,
+    "received": 1797311909504282746,
+    "serial_id": 1067
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 251,
+    "obs": 1797311909594051818,
+    "val": 14283381.45,
+    "received": 1797311909594381775,
+    "serial_id": 1068
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 256,
+    "obs": 1797311909644052530,
+    "val": 8059402.7,
+    "received": 1797311909694331755,
+    "serial_id": 1070
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 260,
+    "obs": 1797311909684097477,
+    "val": 8632271.166,
+    "received": 1797311909684445596,
+    "serial_id": 1069
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 261,
+    "obs": 1797311909694093546,
+    "val": 9043899.458,
+    "received": 1797311909694331755,
+    "serial_id": 1071
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 267,
+    "obs": 1797311909754051737,
+    "val": 6841827.389,
+    "received": 1797311909754309628,
+    "serial_id": 1072
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 272,
+    "obs": 1797311909804088877,
+    "val": 7479018.734,
+    "received": 1797311909804362803,
+    "serial_id": 1073
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 273,
+    "obs": 1797311909814091640,
+    "val": 6999203.07,
+    "received": 1797311909814313581,
+    "serial_id": 1074
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 278,
+    "obs": 1797311909864056648,
+    "val": 5476692.513,
+    "received": 1797311910824501003,
+    "serial_id": 1086
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 282,
+    "obs": 1797311909904055264,
+    "val": 11142184.85,
+    "received": 1797311909904314936,
+    "serial_id": 1075
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 291,
+    "obs": 1797311909994120211,
+    "val": 11914429.17,
+    "received": 1797311909994480111,
+    "serial_id": 1076
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 300,
+    "obs": 1797311910084052108,
+    "val": 12551116,
+    "received": 1797311910084433229,
+    "serial_id": 1077
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 309,
+    "obs": 1797311910174092570,
+    "val": 11943200.66,
+    "received": 1797311910174461187,
+    "serial_id": 1078
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 318,
+    "obs": 1797311910264095323,
+    "val": 12877160.32,
+    "received": 1797311910264420601,
+    "serial_id": 1079
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 327,
+    "obs": 1797311910354056024,
+    "val": 13295716.58,
+    "received": 1797311910354443765,
+    "serial_id": 1080
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 336,
+    "obs": 1797311910444051851,
+    "val": 13899460.56,
+    "received": 1797311910444459082,
+    "serial_id": 1081
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 345,
+    "obs": 1797311910534100315,
+    "val": 14137666.6,
+    "received": 1797311910534462471,
+    "serial_id": 1082
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 354,
+    "obs": 1797311910624052074,
+    "val": 12451343.83,
+    "received": 1797311910624343287,
+    "serial_id": 1083
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 363,
+    "obs": 1797311910714047865,
+    "val": 12090611.28,
+    "received": 1797311910714295165,
+    "serial_id": 1084
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 372,
+    "obs": 1797311910804050984,
+    "val": 12727223.99,
+    "received": 1797311910804474361,
+    "serial_id": 1085
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 374,
+    "obs": 1797311910824033104,
+    "val": 13485977.78,
+    "received": 1797311910824501003,
+    "serial_id": 1087
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 375,
+    "obs": 1797311910834052828,
+    "val": 12096641.58,
+    "received": 1797311910834500251,
+    "serial_id": 1088
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 380,
+    "obs": 1797311910884049167,
+    "val": 13230304.92,
+    "received": 1797311910884456642,
+    "serial_id": 1089
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 381,
+    "obs": 1797311910894051531,
+    "val": 11435096.16,
+    "received": 1797311910894412648,
+    "serial_id": 1090
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 387,
+    "obs": 1797311910954063358,
+    "val": 11471485.05,
+    "received": 1797311910954567505,
+    "serial_id": 1091
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 388,
+    "obs": 1797311910964054504,
+    "val": 13979287.92,
+    "received": 1797311910964402842,
+    "serial_id": 1092
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 396,
+    "obs": 1797311911044145688,
+    "val": 13054038.61,
+    "received": 1797311911044458027,
+    "serial_id": 1093
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 405,
+    "obs": 1797311911134053971,
+    "val": 11980373.52,
+    "received": 1797311911134354636,
+    "serial_id": 1094
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 406,
+    "obs": 1797311911144076910,
+    "val": 14029411.12,
+    "received": 1797311911144306019,
+    "serial_id": 1095
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 415,
+    "obs": 1797311911234163912,
+    "val": 13161943.28,
+    "received": 1797311911234590295,
+    "serial_id": 1096
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 416,
+    "obs": 1797311911244128406,
+    "val": 11766253.93,
+    "received": 1797311911244466998,
+    "serial_id": 1097
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 425,
+    "obs": 1797311911334076832,
+    "val": 12516554.58,
+    "received": 1797311911334453957,
+    "serial_id": 1098
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 434,
+    "obs": 1797311911424139121,
+    "val": 13425524.86,
+    "received": 1797311911424394636,
+    "serial_id": 1099
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 443,
+    "obs": 1797311911514098006,
+    "val": 14008463.78,
+    "received": 1797311911514576018,
+    "serial_id": 1100
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 450,
+    "obs": 1797311911584050528,
+    "val": 11645351.93,
+    "received": 1797311911694400740,
+    "serial_id": 1102
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 452,
+    "obs": 1797311911604048693,
+    "val": 13570087.25,
+    "received": 1797311911604329142,
+    "serial_id": 1101
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 461,
+    "obs": 1797311911694056284,
+    "val": 13294325.93,
+    "received": 1797311911694400740,
+    "serial_id": 1103
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 470,
+    "obs": 1797311911784152896,
+    "val": 12847707.25,
+    "received": 1797311911784503143,
+    "serial_id": 1104
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 479,
+    "obs": 1797311911874152366,
+    "val": 12470771.4,
+    "received": 1797311911874619355,
+    "serial_id": 1105
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 484,
+    "obs": 1797311911924173867,
+    "val": 13974972.53,
+    "received": 1797311911924463024,
+    "serial_id": 1106
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 489,
+    "obs": 1797311911974150297,
+    "val": 12782254,
+    "received": 1797311911974556131,
+    "serial_id": 1107
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 491,
+    "obs": 1797311911994138552,
+    "val": 11618205.63,
+    "received": 1797311911994394984,
+    "serial_id": 1108
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 500,
+    "obs": 1797311912084106647,
+    "val": 11716255.67,
+    "received": 1797311912084362186,
+    "serial_id": 1109
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 502,
+    "obs": 1797311912104051085,
+    "val": 13413094.51,
+    "received": 1797311912104316553,
+    "serial_id": 1110
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 503,
+    "obs": 1797311912114050919,
+    "val": 11682127.9,
+    "received": 1797311912114219031,
+    "serial_id": 1111
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 512,
+    "obs": 1797311912204075458,
+    "val": 12922638.5,
+    "received": 1797311912204365636,
+    "serial_id": 1112
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 521,
+    "obs": 1797311912294140374,
+    "val": 13015120.69,
+    "received": 1797311912294499849,
+    "serial_id": 1113
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 522,
+    "obs": 1797311912304137090,
+    "val": 13260125.67,
+    "received": 1797311912304416242,
+    "serial_id": 1114
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 527,
+    "obs": 1797311912354057415,
+    "val": 12095093.8,
+    "received": 1797311912354399934,
+    "serial_id": 1115
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 529,
+    "obs": 1797311912374060481,
+    "val": 8247968.856,
+    "received": 1797311912424418733,
+    "serial_id": 1116
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 534,
+    "obs": 1797311912424058314,
+    "val": 8624517.096,
+    "received": 1797311912424418733,
+    "serial_id": 1117
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 543,
+    "obs": 1797311912514065311,
+    "val": 9784569.505,
+    "received": 1797311912514351269,
+    "serial_id": 1118
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 545,
+    "obs": 1797311912534059490,
+    "val": 7088266.72,
+    "received": 1797311912534489309,
+    "serial_id": 1119
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 550,
+    "obs": 1797311912584057288,
+    "val": 6922574.64,
+    "received": 1797311912584544979,
+    "serial_id": 1120
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 552,
+    "obs": 1797311912604055620,
+    "val": 6564413.707,
+    "received": 1797311912604373655,
+    "serial_id": 1121
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 560,
+    "obs": 1797311912684061359,
+    "val": 13293262.61,
+    "received": 1797311913944422168,
+    "serial_id": 1136
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 561,
+    "obs": 1797311912694048856,
+    "val": 12184222.76,
+    "received": 1797311912694332575,
+    "serial_id": 1122
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 570,
+    "obs": 1797311912784058526,
+    "val": 11614069.81,
+    "received": 1797311912784455060,
+    "serial_id": 1123
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 579,
+    "obs": 1797311912874049142,
+    "val": 12322467.94,
+    "received": 1797311912874305025,
+    "serial_id": 1124
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 588,
+    "obs": 1797311912964048580,
+    "val": 12231331.76,
+    "received": 1797311912964281619,
+    "serial_id": 1125
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 597,
+    "obs": 1797311913054047603,
+    "val": 11990527.38,
+    "received": 1797311913054293287,
+    "serial_id": 1126
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 606,
+    "obs": 1797311913144060304,
+    "val": 11847467.54,
+    "received": 1797311913144298543,
+    "serial_id": 1127
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 615,
+    "obs": 1797311913234048601,
+    "val": 12187698.76,
+    "received": 1797311913234281037,
+    "serial_id": 1128
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 624,
+    "obs": 1797311913324059535,
+    "val": 12419553.08,
+    "received": 1797311913324340245,
+    "serial_id": 1129
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 633,
+    "obs": 1797311913414048188,
+    "val": 14539811.6,
+    "received": 1797311913414255290,
+    "serial_id": 1130
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 642,
+    "obs": 1797311913504063295,
+    "val": 14522518.09,
+    "received": 1797311913504340945,
+    "serial_id": 1131
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 651,
+    "obs": 1797311913594049198,
+    "val": 14386736.73,
+    "received": 1797311913594315952,
+    "serial_id": 1132
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 660,
+    "obs": 1797311913684059946,
+    "val": 13179858.92,
+    "received": 1797311913684358770,
+    "serial_id": 1133
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 669,
+    "obs": 1797311913774048803,
+    "val": 12311318.11,
+    "received": 1797311913774380102,
+    "serial_id": 1134
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 678,
+    "obs": 1797311913864047737,
+    "val": 12089015.32,
+    "received": 1797311913864461798,
+    "serial_id": 1135
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 686,
+    "obs": 1797311913944062596,
+    "val": 13305720.6,
+    "received": 1797311913944422168,
+    "serial_id": 1137
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 690,
+    "obs": 1797311913984053594,
+    "val": 11697693.94,
+    "received": 1797311913984354828,
+    "serial_id": 1138
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 699,
+    "obs": 1797311914074048458,
+    "val": 11744258.89,
+    "received": 1797311914074310547,
+    "serial_id": 1139
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 708,
+    "obs": 1797311914164053657,
+    "val": 13167726.55,
+    "received": 1797311914164300922,
+    "serial_id": 1140
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 715,
+    "obs": 1797311914234049030,
+    "val": 13696223.25,
+    "received": 1797311914234286242,
+    "serial_id": 1144
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 716,
+    "obs": 1797311914244048415,
+    "val": 12252018.4,
+    "received": 1797311914244228010,
+    "serial_id": 1145
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 721,
+    "obs": 1797311914294049207,
+    "val": 13035344.55,
+    "received": 1797311914294260489,
+    "serial_id": 1146
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 722,
+    "obs": 1797311914304048789,
+    "val": 11400403.14,
+    "received": 1797311914304175115,
+    "serial_id": 1147
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 731,
+    "obs": 1797311914394049449,
+    "val": 12945142.12,
+    "received": 1797311914394255472,
+    "serial_id": 1148
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 740,
+    "obs": 1797311914484048289,
+    "val": 11780277.61,
+    "received": 1797311914484291598,
+    "serial_id": 1151
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 748,
+    "obs": 1797311914564049933,
+    "val": 7999361.12,
+    "received": 1797311914574308211,
+    "serial_id": 1152
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 749,
+    "obs": 1797311914574047862,
+    "val": 8432421.825,
+    "received": 1797311914574308211,
+    "serial_id": 1153
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 750,
+    "obs": 1797311914584049589,
+    "val": 9640141.367,
+    "received": 1797311914584260522,
+    "serial_id": 1154
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 757,
+    "obs": 1797311914654069551,
+    "val": 6805648.739,
+    "received": 1797311914704375629,
+    "serial_id": 1158
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 759,
+    "obs": 1797311914674049680,
+    "val": 6875222.158,
+    "received": 1797311914674361674,
+    "serial_id": 1157
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 762,
+    "obs": 1797311914704052444,
+    "val": 7623847.417,
+    "received": 1797311914704375629,
+    "serial_id": 1159
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 764,
+    "obs": 1797311914724073446,
+    "val": 6068858.971,
+    "received": 1797311914724412228,
+    "serial_id": 1160
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 769,
+    "obs": 1797311914774060197,
+    "val": 5619317.619,
+    "received": 1797311914774344854,
+    "serial_id": 1161
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 770,
+    "obs": 1797311914784050239,
+    "val": 14707720.55,
+    "received": 1797311914784172239,
+    "serial_id": 1162
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 779,
+    "obs": 1797311914874047875,
+    "val": 13706838.93,
+    "received": 1797311914874350532,
+    "serial_id": 1163
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 788,
+    "obs": 1797311914964049673,
+    "val": 13482503.78,
+    "received": 1797311914964441514,
+    "serial_id": 1166
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 797,
+    "obs": 1797311915054047410,
+    "val": 13375933.58,
+    "received": 1797311915054379705,
+    "serial_id": 1167
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 806,
+    "obs": 1797311915144054991,
+    "val": 13029434.31,
+    "received": 1797311915144365455,
+    "serial_id": 1168
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 815,
+    "obs": 1797311915234061852,
+    "val": 13318058.91,
+    "received": 1797311915234370704,
+    "serial_id": 1171
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 824,
+    "obs": 1797311915324049594,
+    "val": 12013022.46,
+    "received": 1797311915324367595,
+    "serial_id": 1172
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 833,
+    "obs": 1797311915414053568,
+    "val": 12800638.87,
+    "received": 1797311915414390593,
+    "serial_id": 1173
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 842,
+    "obs": 1797311915504050067,
+    "val": 12654425.64,
+    "received": 1797311915504301735,
+    "serial_id": 1177
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 851,
+    "obs": 1797311915594048207,
+    "val": 12978430.4,
+    "received": 1797311915594378064,
+    "serial_id": 1178
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 860,
+    "obs": 1797311915684051007,
+    "val": 12439229.42,
+    "received": 1797311915684287051,
+    "serial_id": 1181
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 869,
+    "obs": 1797311915774047655,
+    "val": 13019441.34,
+    "received": 1797311915774289782,
+    "serial_id": 1182
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 878,
+    "obs": 1797311915864053949,
+    "val": 14178886.87,
+    "received": 1797311915864321425,
+    "serial_id": 1183
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 887,
+    "obs": 1797311915954061134,
+    "val": 8666062.631,
+    "received": 1797311915954429346,
+    "serial_id": 1186
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 889,
+    "obs": 1797311915974064439,
+    "val": 8666080.154,
+    "received": 1797311915974776483,
+    "serial_id": 1187
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 893,
+    "obs": 1797311916014048807,
+    "val": 9764224.065,
+    "received": 1797311916014442625,
+    "serial_id": 1188
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 901,
+    "obs": 1797311916094055678,
+    "val": 6896366.213,
+    "received": 1797311916104423726,
+    "serial_id": 1189
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 902,
+    "obs": 1797311916104071455,
+    "val": 7124857.422,
+    "received": 1797311916104423726,
+    "serial_id": 1190
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 906,
+    "obs": 1797311916144049815,
+    "val": 6395139.67,
+    "received": 1797311916144412317,
+    "serial_id": 1191
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 907,
+    "obs": 1797311916154051524,
+    "val": 5300951.134,
+    "received": 1797311916324426562,
+    "serial_id": 1195
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 915,
+    "obs": 1797311916234048849,
+    "val": 12835370.18,
+    "received": 1797311916234408334,
+    "serial_id": 1194
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 924,
+    "obs": 1797311916324058957,
+    "val": 12457659.03,
+    "received": 1797311916324426562,
+    "serial_id": 1196
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 926,
+    "obs": 1797311916344050116,
+    "val": 13494947.56,
+    "received": 1797311916344356760,
+    "serial_id": 1197
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 931,
+    "obs": 1797311916394050491,
+    "val": 13884510.28,
+    "received": 1797311916394445556,
+    "serial_id": 1198
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 932,
+    "obs": 1797311916404063707,
+    "val": 12308314.7,
+    "received": 1797311916404351457,
+    "serial_id": 1199
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 940,
+    "obs": 1797311916484065076,
+    "val": 13707435.99,
+    "received": 1797311916484472822,
+    "serial_id": 1202
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 944,
+    "obs": 1797311916524053387,
+    "val": 12012824.52,
+    "received": 1797311916524406108,
+    "serial_id": 1203
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 953,
+    "obs": 1797311916614048787,
+    "val": 11956011.62,
+    "received": 1797311916614408649,
+    "serial_id": 1204
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 954,
+    "obs": 1797311916624052883,
+    "val": 13515521.41,
+    "received": 1797311916624347796,
+    "serial_id": 1205
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 959,
+    "obs": 1797311916674055603,
+    "val": 12390014.26,
+    "received": 1797311916674298424,
+    "serial_id": 1209
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 960,
+    "obs": 1797311916684067529,
+    "val": 13711364.79,
+    "received": 1797311916684339173,
+    "serial_id": 1210
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 965,
+    "obs": 1797311916734049013,
+    "val": 12052192.45,
+    "received": 1797311916734386836,
+    "serial_id": 1211
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 966,
+    "obs": 1797311916744065366,
+    "val": 13612092.29,
+    "received": 1797311916744313653,
+    "serial_id": 1212
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 971,
+    "obs": 1797311916794063108,
+    "val": 12649647.24,
+    "received": 1797311916794383542,
+    "serial_id": 1213
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 972,
+    "obs": 1797311916804062057,
+    "val": 13717434.5,
+    "received": 1797311916804315423,
+    "serial_id": 1214
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 979,
+    "obs": 1797311916874047740,
+    "val": 10961507.7,
+    "received": 1797311917014381972,
+    "serial_id": 1219
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 981,
+    "obs": 1797311916894061204,
+    "val": 12406210.17,
+    "received": 1797311916894327429,
+    "serial_id": 1215
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 990,
+    "obs": 1797311916984061665,
+    "val": 12390736.07,
+    "received": 1797311916984374766,
+    "serial_id": 1218
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 993,
+    "obs": 1797311917014062028,
+    "val": 12101408.61,
+    "received": 1797311917014381972,
+    "serial_id": 1220
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 994,
+    "obs": 1797311917024048062,
+    "val": 13202616.12,
+    "received": 1797311917024204025,
+    "serial_id": 1221
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 996,
+    "obs": 1797311917044061186,
+    "val": 11506824.3,
+    "received": 1797311917224251855,
+    "serial_id": 1226
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1003,
+    "obs": 1797311917114066727,
+    "val": 12879961.74,
+    "received": 1797311917114374440,
+    "serial_id": 1222
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1012,
+    "obs": 1797311917204060665,
+    "val": 13665386.2,
+    "received": 1797311917204366507,
+    "serial_id": 1225
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1014,
+    "obs": 1797311917224048786,
+    "val": 12334970.2,
+    "received": 1797311917224251855,
+    "serial_id": 1227
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1018,
+    "obs": 1797311917264049507,
+    "val": 14049208.75,
+    "received": 1797311917264318940,
+    "serial_id": 1228
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1024,
+    "obs": 1797311917324060009,
+    "val": 13930224.73,
+    "received": 1797311917324308689,
+    "serial_id": 1229
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1025,
+    "obs": 1797311917334061485,
+    "val": 12419893.17,
+    "received": 1797311917334279089,
+    "serial_id": 1230
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1034,
+    "obs": 1797311917424053384,
+    "val": 12009396.35,
+    "received": 1797311917424323604,
+    "serial_id": 1233
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1035,
+    "obs": 1797311917434062597,
+    "val": 13471563.84,
+    "received": 1797311917434307573,
+    "serial_id": 1234
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1037,
+    "obs": 1797311917454049219,
+    "val": 10416951.17,
+    "received": 1797311917514408636,
+    "serial_id": 1235
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1043,
+    "obs": 1797311917514059165,
+    "val": 11916250.88,
+    "received": 1797311917514408636,
+    "serial_id": 1236
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1044,
+    "obs": 1797311917524048529,
+    "val": 13667608.45,
+    "received": 1797311917524236215,
+    "serial_id": 1237
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1049,
+    "obs": 1797311917574059707,
+    "val": 12193699.73,
+    "received": 1797311917574379756,
+    "serial_id": 1238
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1050,
+    "obs": 1797311917584059615,
+    "val": 13745369.63,
+    "received": 1797311917584312625,
+    "serial_id": 1239
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1051,
+    "obs": 1797311917594047234,
+    "val": 10639616.91,
+    "received": 1797311917794302155,
+    "serial_id": 1244
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1059,
+    "obs": 1797311917674056706,
+    "val": 13519136.43,
+    "received": 1797311917674331515,
+    "serial_id": 1242
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1068,
+    "obs": 1797311917764048083,
+    "val": 13231931.97,
+    "received": 1797311917764275220,
+    "serial_id": 1243
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1071,
+    "obs": 1797311917794059398,
+    "val": 13182121.62,
+    "received": 1797311917794302155,
+    "serial_id": 1245
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1072,
+    "obs": 1797311917804048810,
+    "val": 11457372.15,
+    "received": 1797311917804209135,
+    "serial_id": 1246
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1081,
+    "obs": 1797311917894058530,
+    "val": 13348170.05,
+    "received": 1797311917894310704,
+    "serial_id": 1247
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1084,
+    "obs": 1797311917924052670,
+    "val": 12294845.49,
+    "received": 1797311917924305653,
+    "serial_id": 1251
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1088,
+    "obs": 1797311917964047446,
+    "val": 13582051.5,
+    "received": 1797311917964199146,
+    "serial_id": 1252
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1091,
+    "obs": 1797311917994077209,
+    "val": 14351200.95,
+    "received": 1797311918114417571,
+    "serial_id": 1254
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1097,
+    "obs": 1797311918054052081,
+    "val": 13488158.58,
+    "received": 1797311918054447753,
+    "serial_id": 1253
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1103,
+    "obs": 1797311918114054221,
+    "val": 13473555.17,
+    "received": 1797311918114417571,
+    "serial_id": 1255
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1104,
+    "obs": 1797311918124081487,
+    "val": 11699014.75,
+    "received": 1797311918124423004,
+    "serial_id": 1256
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1113,
+    "obs": 1797311918214051709,
+    "val": 11356383.33,
+    "received": 1797311918214390939,
+    "serial_id": 1259
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1122,
+    "obs": 1797311918304385969,
+    "val": 12081846.57,
+    "received": 1797311918304622940,
+    "serial_id": 1260
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1129,
+    "obs": 1797311918374051571,
+    "val": 13857776.91,
+    "received": 1797311918374414726,
+    "serial_id": 1261
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1130,
+    "obs": 1797311918384056268,
+    "val": 12671039.87,
+    "received": 1797311918384318422,
+    "serial_id": 1262
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1139,
+    "obs": 1797311918474051851,
+    "val": 11340776.93,
+    "received": 1797311918474387609,
+    "serial_id": 1265
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1144,
+    "obs": 1797311918524073906,
+    "val": 12781433.93,
+    "received": 1797311918524431593,
+    "serial_id": 1266
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1153,
+    "obs": 1797311918614055638,
+    "val": 13138401.75,
+    "received": 1797311918614382220,
+    "serial_id": 1267
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1154,
+    "obs": 1797311918624052950,
+    "val": 11694092.25,
+    "received": 1797311918624253558,
+    "serial_id": 1268
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1159,
+    "obs": 1797311918674052179,
+    "val": 12231421.51,
+    "received": 1797311918674358832,
+    "serial_id": 1271
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1160,
+    "obs": 1797311918684051181,
+    "val": 11102547.71,
+    "received": 1797311918684215936,
+    "serial_id": 1272
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1165,
+    "obs": 1797311918734078926,
+    "val": 8676579.383,
+    "received": 1797311918784308782,
+    "serial_id": 1274
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1169,
+    "obs": 1797311918774092199,
+    "val": 7858425.557,
+    "received": 1797311918774393267,
+    "serial_id": 1273
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1170,
+    "obs": 1797311918784061111,
+    "val": 8478462.256,
+    "received": 1797311918784308782,
+    "serial_id": 1275
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1175,
+    "obs": 1797311918834054263,
+    "val": 0,
+    "received": 1797311918834328881,
+    "serial_id": 1276
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1176,
+    "obs": 1797311918844054101,
+    "val": 8226717.849,
+    "received": 1797311918844253920,
+    "serial_id": 1277
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1177,
+    "obs": 1797311918854052867,
+    "val": 7405536.209,
+    "received": 1797311918854191505,
+    "serial_id": 1278
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1179,
+    "obs": 1797311918874089899,
+    "val": 5976644.234,
+    "received": 1797311918914399489,
+    "serial_id": 1279
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1183,
+    "obs": 1797311918914104969,
+    "val": 6615913.87,
+    "received": 1797311918914399489,
+    "serial_id": 1280
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1184,
+    "obs": 1797311918924053443,
+    "val": 6179132.554,
+    "received": 1797311918924287546,
+    "serial_id": 1283
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1189,
+    "obs": 1797311918974083951,
+    "val": 4984993.834,
+    "received": 1797311918974373565,
+    "serial_id": 1284
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1190,
+    "obs": 1797311918984062856,
+    "val": 13583183.36,
+    "received": 1797311918984401195,
+    "serial_id": 1285
+  },
+  {
+    "run": "pre-fixture-1215131813",
+    "method": "tel",
+    "stream": "s1-fixture",
+    "idx": 1199,
+    "obs": 1797311919074049539,
+    "val": 13910962.88,
+    "received": 1797311919074365629,
+    "serial_id": 1286
+  }
+]

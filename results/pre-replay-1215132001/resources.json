@@ -1,0 +1,10 @@
+{
+  "method": "tel",
+  "inputs": 160,
+  "body_bytes": 14254,
+  "sender_eth0_tx": 58523,
+  "sender_cpu_ms": 77.42337,
+  "receiver_cpu_ms": 77.071414,
+  "sender_maxrss_kib": 23836,
+  "receiver_maxrss_kib": 35208
+}

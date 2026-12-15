@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "counts": {
+    "inputs": 7000,
+    "telsift": 1377,
+    "deferred": 131,
+    "closures": 315,
+    "guarded": 1427
+  },
+  "expected": {
+    "inputs": 7000,
+    "telsift": 1377,
+    "deferred": 131,
+    "closures": 315,
+    "guarded": 1427
+  },
+  "python": "3.13.12",
+  "numpy": "2.4.4",
+  "pandas": "3.0.2"
+}

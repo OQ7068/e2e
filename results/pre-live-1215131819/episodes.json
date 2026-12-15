@@ -1,0 +1,109 @@
+{
+  "episodes": [
+    {
+      "begin": 100,
+      "end": 105,
+      "idx": 100,
+      "already_exported": true,
+      "delay_steps": 0,
+      "duration_ms": 1249.958447
+    },
+    {
+      "begin": 120,
+      "end": 125,
+      "idx": 120,
+      "already_exported": true,
+      "delay_steps": 0,
+      "duration_ms": 1249.99177
+    },
+    {
+      "begin": 136,
+      "end": 141,
+      "idx": 140,
+      "already_exported": false,
+      "delay_steps": 1,
+      "duration_ms": 1249.936742,
+      "first_hit_ns": 1797311949428612980,
+      "before_hit": 0.6340731197852584,
+      "after_hit": 0.9007298080586765,
+      "after_without_marker": 0.6232207004979979,
+      "same_poll_new_indices": [
+        140,
+        141
+      ]
+    },
+    {
+      "begin": 144,
+      "end": 149,
+      "idx": 144,
+      "already_exported": true,
+      "delay_steps": 0,
+      "duration_ms": 1249.923129
+    },
+    {
+      "begin": 151,
+      "end": 156,
+      "idx": 156,
+      "already_exported": false,
+      "delay_steps": 0,
+      "duration_ms": 1250.024241
+    },
+    {
+      "begin": 168,
+      "end": 180,
+      "idx": 168,
+      "already_exported": true,
+      "delay_steps": 0,
+      "duration_ms": 2999.971001
+    },
+    {
+      "begin": 192,
+      "end": 204,
+      "idx": 192,
+      "already_exported": true,
+      "delay_steps": 0,
+      "duration_ms": 2999.711592
+    },
+    {
+      "begin": 220,
+      "end": 228,
+      "idx": 220,
+      "already_exported": true,
+      "delay_steps": 0,
+      "duration_ms": 1999.749455
+    },
+    {
+      "begin": 252,
+      "end": 300,
+      "idx": 268,
+      "already_exported": false,
+      "delay_steps": 32,
+      "duration_ms": 11999.875636,
+      "first_hit_ns": 1797311989170765506,
+      "before_hit": 6.239042440635126,
+      "after_hit": 9.314826383371095,
+      "after_without_marker": 9.034071191962218,
+      "same_poll_new_indices": [
+        268,
+        300
+      ]
+    },
+    {
+      "begin": 320,
+      "end": 343,
+      "idx": 333,
+      "already_exported": false,
+      "delay_steps": 10,
+      "duration_ms": 5749.873614,
+      "first_hit_ns": 1797311999932644100,
+      "before_hit": 3.946725515575162,
+      "after_hit": 2.5624714528331056,
+      "after_without_marker": 2.971257989176022,
+      "same_poll_new_indices": [
+        333,
+        343
+      ]
+    }
+  ],
+  "open_at_cutoff": false
+}
