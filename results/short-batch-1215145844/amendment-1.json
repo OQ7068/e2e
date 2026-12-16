@@ -1,0 +1,8 @@
+{
+  "reason": "Receiver sees UPF forwarding address; sender independently verifies UE tunnel address. No change to experiment, policies, plans or scoring.",
+  "retained_run": "short-1215145844-a",
+  "hashes": {
+    "short/quality_v2.py": "47c9e3d9d0ed1398c0c02e788348ba9e3b0b9060b38093d55d2272bc181c8f3c",
+    "short/resume.py": "b85786b0801260a7911a5b12d45606efca7cef0c836510a96b9de11cc1b789a2"
+  }
+}

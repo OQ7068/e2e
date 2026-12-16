@@ -1,0 +1,68 @@
+results/short-1215165405-m1g
+running short-1215165405-m1g
+{
+  "run": "short-1215165405-m1g",
+  "inputs": 800,
+  "warmup_s": 24.75004937,
+  "near": 198,
+  "interval_ms": {
+    "n": 799,
+    "p50": 250.0003,
+    "p95": 250.3583,
+    "max": 251.347
+  },
+  "crossings": 32,
+  "methods": {
+    "guard": {
+      "stored": 175,
+      "post_warmup": 155,
+      "cr": 77.85714285714286,
+      "body_bytes": 19406,
+      "delayed": [],
+      "onset_ms": {
+        "n": 16,
+        "p50": 16.2865,
+        "p95": 21.682,
+        "max": 21.8182
+      },
+      "recovery_ms": {
+        "n": 16,
+        "p50": 9.8514,
+        "p95": 18.0893,
+        "max": 21.5575
+      },
+      "immediate_ms": {
+        "n": 155,
+        "p50": 12.0073,
+        "p95": 20.7301,
+        "max": 22.8095
+      },
+      "late_ms": {
+        "n": 0
+      },
+      "near_smape": 2.14417,
+      "near_no_late": 2.14417,
+      "decision_to_ack_ms": {
+        "n": 155,
+        "p50": 2.0724,
+        "p95": 2.9426,
+        "max": 3.6473
+      },
+      "decision_to_visible_ms": {
+        "n": 155,
+        "p50": 11.9894,
+        "p95": 20.7068,
+        "max": 22.7789
+      },
+      "queue_and_encoding_ms": {
+        "n": 155,
+        "p50": 0.2041,
+        "p95": 0.2897,
+        "max": 0.3276
+      }
+    }
+  },
+  "input_hash": "8b12e3e676da226a863b2d88b2313f8ed4121626843b37e10b3b97a42a9445be"
+}
+32 edges across policies, visible before next: 32
+{'method': 'guard', 'inputs': 800, 'body_bytes': 21899, 'sender_eth0_tx': 90575, 'sender_cpu_ms': 242.635824, 'receiver_cpu_ms': 176.873357, 'sender_maxrss_kib': 23600, 'receiver_maxrss_kib': 35096, 'steady': {'inputs': 700, 'body_bytes': 19406, 'sender_eth0_tx': 80028, 'sender_cpu_ms': 221.441127, 'receiver_cpu_ms': 163.667575}}

@@ -1,0 +1,11 @@
+{
+  "case": "b3",
+  "run": "short-1215165405-m3t",
+  "mode": "replay",
+  "source": "results/short-1215145844-b3",
+  "n": 800,
+  "methods": [
+    "tel"
+  ],
+  "source_sha": "cf0a4e6e40ab61afe64310d50bab08cb5664784ede1f47b5582bad168d664702"
+}

@@ -1,0 +1,17 @@
+{
+  "method": "chg",
+  "inputs": 800,
+  "body_bytes": 66867,
+  "sender_eth0_tx": 276733,
+  "sender_cpu_ms": 459.71965,
+  "receiver_cpu_ms": 483.034407,
+  "sender_maxrss_kib": 26308,
+  "receiver_maxrss_kib": 35024,
+  "steady": {
+    "inputs": 700,
+    "body_bytes": 54497,
+    "sender_eth0_tx": 225269,
+    "sender_cpu_ms": 407.003455,
+    "receiver_cpu_ms": 427.835254
+  }
+}

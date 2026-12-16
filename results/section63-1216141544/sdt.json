@@ -1,0 +1,15 @@
+{
+  "run": "short-1216141544-s1s",
+  "out": "results/section63-1216141544/sdt",
+  "mode": "replay",
+  "case": "b1",
+  "source": "/usr/mywork/telsift-e2e/results/short-1215145844-b1",
+  "source_sha": "b588b12184312508c9d3c33258a98fe676f0d025ddf1ca81ae7579ffa295fd38",
+  "n": 800,
+  "methods": [
+    "sdt"
+  ],
+  "setting": [
+    24654.78825271175
+  ]
+}

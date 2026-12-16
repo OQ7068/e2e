@@ -1,0 +1,23 @@
+START short-1215145844-a
+Traceback (most recent call last):
+  File "/usr/mywork/telsift-e2e/short/batch.py", line 33, in <module>
+    call(['short/'+script+'.py',out],folder/'batch.log',120)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/mywork/telsift-e2e/short/batch.py", line 16, in call
+    sp.run([sys.executable,'-B',*map(str,args)],stdout=f,stderr=sp.STDOUT,check=True,timeout=timeout)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yan/miniconda3/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/home/yan/miniconda3/bin/python3', '-B', 'short/quality.py', 'results/short-1215145844-a']' returned non-zero exit status 1.
+Traceback (most recent call last):
+  File "/usr/mywork/telsift-e2e/short/batch.py", line 33, in <module>
+    call(['short/'+script+'.py',out],folder/'batch.log',120)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/mywork/telsift-e2e/short/batch.py", line 16, in call
+    sp.run([sys.executable,'-B',*map(str,args)],stdout=f,stderr=sp.STDOUT,check=True,timeout=timeout)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yan/miniconda3/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/home/yan/miniconda3/bin/python3', '-B', 'short/quality.py', 'results/short-1215145844-a']' returned non-zero exit status 1.

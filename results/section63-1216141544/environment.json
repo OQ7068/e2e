@@ -1,0 +1,9 @@
+{
+  "python": "3.13.12 | packaged by Anaconda, Inc. | (main, Feb 24 2026, 16:13:31) [GCC 14.3.0]",
+  "platform": "Linux-6.8.0-60-generic-x86_64-with-glibc2.35",
+  "threads": 1,
+  "source_sha": "b588b12184312508c9d3c33258a98fe676f0d025ddf1ca81ae7579ffa295fd38",
+  "previous_memory_sha": "066de959350a0fce3caecd918196a9265ca3b30e98f6839b23d03484fd1df0ba",
+  "previous_cpu_sha": "4a5faec77eed58d7c0603f38a687a5149df27f11c0d8bc21262efc00c690adc8",
+  "frozen_settings_sha": "5f654fc22e527bfb9d4c13f1334b323a88d495871770aaf7c96e0c9e4dabadbe"
+}

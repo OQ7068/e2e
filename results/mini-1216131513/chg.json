@@ -1,0 +1,14 @@
+{
+  "run": "short-1216131513-xc",
+  "case": "b1",
+  "mode": "replay",
+  "source": "results/short-1215145844-b1",
+  "source_sha": "b588b12184312508c9d3c33258a98fe676f0d025ddf1ca81ae7579ffa295fd38",
+  "n": 800,
+  "methods": [
+    "chg"
+  ],
+  "setting": [
+    0.02741415462432727
+  ]
+}

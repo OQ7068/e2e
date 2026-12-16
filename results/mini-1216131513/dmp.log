@@ -1,0 +1,3 @@
+results/short-1216131513-xd
+running short-1216131513-xd
+{'method': 'dmp', 'inputs': 800, 'body_bytes': 86012, 'sender_eth0_tx': 355630, 'sender_cpu_ms': 560.192267, 'receiver_cpu_ms': 631.494978, 'sender_maxrss_kib': 26264, 'receiver_maxrss_kib': 34504, 'steady': {'inputs': 700, 'body_bytes': 73642, 'sender_eth0_tx': 304166, 'sender_cpu_ms': 514.333232, 'receiver_cpu_ms': 580.826521}}

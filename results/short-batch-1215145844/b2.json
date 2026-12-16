@@ -1,0 +1,13 @@
+{
+  "case": "b2",
+  "mode": "live",
+  "run": "short-1215145844-b2",
+  "n": 800,
+  "methods": [
+    "full",
+    "guard",
+    "tel"
+  ],
+  "plan": "results/short-batch-1215145844/plan-4102.json",
+  "seed": 4102
+}

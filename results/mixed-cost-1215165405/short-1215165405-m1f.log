@@ -1,0 +1,68 @@
+results/short-1215165405-m1f
+running short-1215165405-m1f
+{
+  "run": "short-1215165405-m1f",
+  "inputs": 800,
+  "warmup_s": 24.749844568,
+  "near": 198,
+  "interval_ms": {
+    "n": 799,
+    "p50": 250.0015,
+    "p95": 250.5091,
+    "max": 251.5211
+  },
+  "crossings": 32,
+  "methods": {
+    "full": {
+      "stored": 800,
+      "post_warmup": 700,
+      "cr": 0.0,
+      "body_bytes": 87645,
+      "delayed": [],
+      "onset_ms": {
+        "n": 16,
+        "p50": 12.2341,
+        "p95": 20.4831,
+        "max": 23.2134
+      },
+      "recovery_ms": {
+        "n": 16,
+        "p50": 12.3316,
+        "p95": 21.8456,
+        "max": 22.5936
+      },
+      "immediate_ms": {
+        "n": 700,
+        "p50": 12.7366,
+        "p95": 21.8964,
+        "max": 95.9805
+      },
+      "late_ms": {
+        "n": 0
+      },
+      "near_smape": 0.0,
+      "near_no_late": 0.0,
+      "decision_to_ack_ms": {
+        "n": 700,
+        "p50": 2.1994,
+        "p95": 3.1457,
+        "max": 91.1563
+      },
+      "decision_to_visible_ms": {
+        "n": 700,
+        "p50": 12.7114,
+        "p95": 21.8756,
+        "max": 95.9562
+      },
+      "queue_and_encoding_ms": {
+        "n": 700,
+        "p50": 0.2052,
+        "p95": 0.3055,
+        "max": 1.562
+      }
+    }
+  },
+  "input_hash": "1d45a71aa78e00784636fa249a4dc467f3a69b2136c14cb6f9af812d4fec1210"
+}
+32 edges across policies, visible before next: 32
+{'method': 'full', 'inputs': 800, 'body_bytes': 100115, 'sender_eth0_tx': 411291, 'sender_cpu_ms': 705.084757, 'receiver_cpu_ms': 833.309131, 'sender_maxrss_kib': 23960, 'receiver_maxrss_kib': 34616, 'steady': {'inputs': 700, 'body_bytes': 87645, 'sender_eth0_tx': 359727, 'sender_cpu_ms': 651.094801, 'receiver_cpu_ms': 780.20793}}

@@ -1,0 +1,17 @@
+{
+  "method": "full",
+  "inputs": 800,
+  "body_bytes": 100105,
+  "sender_eth0_tx": 411323,
+  "sender_cpu_ms": 687.68328,
+  "receiver_cpu_ms": 820.871284,
+  "sender_maxrss_kib": 24036,
+  "receiver_maxrss_kib": 36012,
+  "steady": {
+    "inputs": 700,
+    "body_bytes": 87645,
+    "sender_eth0_tx": 359769,
+    "sender_cpu_ms": 635.09432,
+    "receiver_cpu_ms": 764.348629
+  }
+}

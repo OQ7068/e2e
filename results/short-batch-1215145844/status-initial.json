@@ -1,0 +1,8 @@
+{
+  "pid": 3126528,
+  "updated_ns": 1797318090161696001,
+  "state": "failed",
+  "current": "short-1215145844-a",
+  "completed": [],
+  "error": "Command '['/home/yan/miniconda3/bin/python3', '-B', 'short/quality.py', 'results/short-1215145844-a']' returned non-zero exit status 1."
+}

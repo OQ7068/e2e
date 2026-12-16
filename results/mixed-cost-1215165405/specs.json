@@ -1,0 +1,101 @@
+[
+  {
+    "case": "b1",
+    "run": "short-1215165405-m1f",
+    "mode": "replay",
+    "source": "results/short-1215145844-b1",
+    "n": 800,
+    "methods": [
+      "full"
+    ],
+    "source_sha": "b588b12184312508c9d3c33258a98fe676f0d025ddf1ca81ae7579ffa295fd38"
+  },
+  {
+    "case": "b1",
+    "run": "short-1215165405-m1g",
+    "mode": "replay",
+    "source": "results/short-1215145844-b1",
+    "n": 800,
+    "methods": [
+      "guard"
+    ],
+    "source_sha": "b588b12184312508c9d3c33258a98fe676f0d025ddf1ca81ae7579ffa295fd38"
+  },
+  {
+    "case": "b1",
+    "run": "short-1215165405-m1t",
+    "mode": "replay",
+    "source": "results/short-1215145844-b1",
+    "n": 800,
+    "methods": [
+      "tel"
+    ],
+    "source_sha": "b588b12184312508c9d3c33258a98fe676f0d025ddf1ca81ae7579ffa295fd38"
+  },
+  {
+    "case": "b2",
+    "run": "short-1215165405-m2g",
+    "mode": "replay",
+    "source": "results/short-1215145844-b2",
+    "n": 800,
+    "methods": [
+      "guard"
+    ],
+    "source_sha": "42e33095de14ef1291b15e8a8a0f2abb4cd4171be8a3c3c52c0df3f86456e306"
+  },
+  {
+    "case": "b2",
+    "run": "short-1215165405-m2t",
+    "mode": "replay",
+    "source": "results/short-1215145844-b2",
+    "n": 800,
+    "methods": [
+      "tel"
+    ],
+    "source_sha": "42e33095de14ef1291b15e8a8a0f2abb4cd4171be8a3c3c52c0df3f86456e306"
+  },
+  {
+    "case": "b2",
+    "run": "short-1215165405-m2f",
+    "mode": "replay",
+    "source": "results/short-1215145844-b2",
+    "n": 800,
+    "methods": [
+      "full"
+    ],
+    "source_sha": "42e33095de14ef1291b15e8a8a0f2abb4cd4171be8a3c3c52c0df3f86456e306"
+  },
+  {
+    "case": "b3",
+    "run": "short-1215165405-m3t",
+    "mode": "replay",
+    "source": "results/short-1215145844-b3",
+    "n": 800,
+    "methods": [
+      "tel"
+    ],
+    "source_sha": "cf0a4e6e40ab61afe64310d50bab08cb5664784ede1f47b5582bad168d664702"
+  },
+  {
+    "case": "b3",
+    "run": "short-1215165405-m3f",
+    "mode": "replay",
+    "source": "results/short-1215145844-b3",
+    "n": 800,
+    "methods": [
+      "full"
+    ],
+    "source_sha": "cf0a4e6e40ab61afe64310d50bab08cb5664784ede1f47b5582bad168d664702"
+  },
+  {
+    "case": "b3",
+    "run": "short-1215165405-m3g",
+    "mode": "replay",
+    "source": "results/short-1215145844-b3",
+    "n": 800,
+    "methods": [
+      "guard"
+    ],
+    "source_sha": "cf0a4e6e40ab61afe64310d50bab08cb5664784ede1f47b5582bad168d664702"
+  }
+]

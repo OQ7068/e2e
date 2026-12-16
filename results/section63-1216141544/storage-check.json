@@ -1,0 +1,6 @@
+{
+  "tables": 20,
+  "rows": 40,
+  "scope": "session-local temporary tables, copied structure and indexes for point rows; bytea block snapshot separately",
+  "limitations": "page granularity, temporary tables and small snapshots; excludes WAL and production write amplification"
+}

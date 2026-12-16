@@ -1,0 +1,39 @@
+{
+  "method": "csmon",
+  "scale": 1218492.983435868,
+  "seed": 42,
+  "factor": 10,
+  "max_jitter_ms": 15.892098,
+  "full": {
+    "body_bytes": 11707,
+    "sender_eth0_tx": 57189,
+    "sender_cpu_ms": 51.000293,
+    "receiver_cpu_ms": 63.261985,
+    "requests": 111,
+    "rows": 111
+  },
+  "steady": {
+    "body_bytes": 9207,
+    "encoded_payload_bytes": 3464,
+    "sender_eth0_tx": 14105,
+    "sender_cpu_ms": 9.32891,
+    "requests": 11,
+    "rows": 11,
+    "receiver_cpu_ms": 12.629641
+  },
+  "empty_sizes": [
+    0,
+    8192,
+    16384
+  ],
+  "loaded_sizes": [
+    16384,
+    16384,
+    65536
+  ],
+  "logical_bytes": 14956,
+  "steady_logical_bytes": 9559,
+  "sender_maxrss_kib": 16660,
+  "receiver_maxrss_kib": 35540,
+  "measurement": "pre-encoded blocks; sender CPU excludes encoding; temporary bytea table; metadata timestamps, scale and seed transmitted"
+}

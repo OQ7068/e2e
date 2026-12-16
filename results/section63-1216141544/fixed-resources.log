@@ -1,0 +1,1 @@
+{'method': 'fixed', 'inputs': 800, 'body_bytes': 30002, 'sender_eth0_tx': 123856, 'sender_cpu_ms': 257.758118, 'receiver_cpu_ms': 210.195706, 'sender_maxrss_kib': 25472, 'receiver_maxrss_kib': 35664, 'steady': {'inputs': 700, 'body_bytes': 17532, 'sender_eth0_tx': 72292, 'sender_cpu_ms': 207.656834, 'receiver_cpu_ms': 153.438133}}

@@ -1,0 +1,30 @@
+{
+  "method": "sdt",
+  "max_jitter_ms": 0.937732,
+  "resources": {
+    "method": "sdt",
+    "inputs": 800,
+    "body_bytes": 32502,
+    "sender_eth0_tx": 134186,
+    "sender_cpu_ms": 280.61039,
+    "receiver_cpu_ms": 231.588195,
+    "sender_maxrss_kib": 25492,
+    "receiver_maxrss_kib": 34372,
+    "steady": {
+      "requests": 160,
+      "rows": 160
+    },
+    "full": {
+      "requests": 260,
+      "rows": 260
+    }
+  },
+  "db_sizes": [
+    {
+      "method": "sdt",
+      "rows": 260,
+      "logical_row_bytes": 35360
+    }
+  ],
+  "source_time_preserved": true
+}

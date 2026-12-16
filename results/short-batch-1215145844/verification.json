@@ -1,0 +1,57 @@
+{
+  "verified_runs": 13,
+  "source_replays": 9,
+  "raw_audit_passes": 13,
+  "net_input_seconds": 1600.0,
+  "scheduled_active_seconds": 1886.0,
+  "first_to_last_scheduled_seconds": 4045.051590811,
+  "between_run_and_resume_seconds": 2159.051590811,
+  "streams": [
+    {
+      "case": "a",
+      "sent": 12355,
+      "received": 12355,
+      "closed": 13,
+      "delayed": 1,
+      "open_at_cutoff": false,
+      "delayed_improved": 1,
+      "delayed_worsened": 0,
+      "delayed_tied": 0
+    },
+    {
+      "case": "b1",
+      "sent": 22714,
+      "received": 22714,
+      "closed": 32,
+      "delayed": 19,
+      "open_at_cutoff": false,
+      "delayed_improved": 16,
+      "delayed_worsened": 3,
+      "delayed_tied": 0
+    },
+    {
+      "case": "b2",
+      "sent": 23253,
+      "received": 23253,
+      "closed": 33,
+      "delayed": 21,
+      "open_at_cutoff": true,
+      "delayed_improved": 16,
+      "delayed_worsened": 5,
+      "delayed_tied": 0
+    },
+    {
+      "case": "b3",
+      "sent": 22823,
+      "received": 22823,
+      "closed": 34,
+      "delayed": 19,
+      "open_at_cutoff": false,
+      "delayed_improved": 18,
+      "delayed_worsened": 1,
+      "delayed_tied": 0
+    }
+  ],
+  "timing_note": "Scheduled windows plus 18s setup each; excludes local validation time. First attempt stopped after A, then a long wait preceded resumption.",
+  "verification_sha": "897830015b5eeaaa992967166905f7ede3f33558d356ca9c2660406b0c1831bd"
+}

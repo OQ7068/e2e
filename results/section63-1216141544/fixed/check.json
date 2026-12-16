@@ -1,0 +1,30 @@
+{
+  "method": "fixed",
+  "max_jitter_ms": 1.345699,
+  "resources": {
+    "method": "fixed",
+    "inputs": 800,
+    "body_bytes": 30002,
+    "sender_eth0_tx": 123856,
+    "sender_cpu_ms": 257.758118,
+    "receiver_cpu_ms": 210.195706,
+    "sender_maxrss_kib": 25472,
+    "receiver_maxrss_kib": 35664,
+    "steady": {
+      "requests": 140,
+      "rows": 140
+    },
+    "full": {
+      "requests": 240,
+      "rows": 240
+    }
+  },
+  "db_sizes": [
+    {
+      "method": "fixed",
+      "rows": 240,
+      "logical_row_bytes": 32640
+    }
+  ],
+  "source_time_preserved": true
+}

@@ -1,0 +1,11 @@
+{
+  "state": "failed",
+  "pid": 1095317,
+  "completed": [
+    "preflight",
+    "network",
+    "storage"
+  ],
+  "current": "processing",
+  "error": "CalledProcessError(1, ['/home/yan/miniconda3/bin/python3', '-B', 'section63/performance.py', 'results/section63-1216141544'])"
+}

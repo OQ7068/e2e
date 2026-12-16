@@ -1,0 +1,15 @@
+{
+  "python": "3.13.12 | packaged by Anaconda, Inc. | (main, Feb 24 2026, 16:13:31) [GCC 14.3.0]",
+  "numpy": "2.4.4",
+  "pandas": "3.0.2",
+  "platform": "Linux-6.8.0-60-generic-x86_64-with-glibc2.35",
+  "cpu": "Intel(R) Core(TM) i7-14700",
+  "kubernetes_client": "v1.32.0",
+  "kubernetes_server": "v1.32.0",
+  "postgres": "PostgreSQL 16.16 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit",
+  "numeric_threads": 1,
+  "cluster_images": [
+    "python:3.10-slim",
+    "telsift-dbclient:pilot"
+  ]
+}

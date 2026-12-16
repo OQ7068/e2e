@@ -1,0 +1,80 @@
+{
+  "run": "short-1215145844-c3t",
+  "inputs": 400,
+  "warmup_s": 24.749975554,
+  "near": 72,
+  "interval_ms": {
+    "n": 399,
+    "p50": 249.9994,
+    "p95": 250.1884,
+    "max": 250.7829
+  },
+  "crossings": 8,
+  "methods": {
+    "tel": {
+      "stored": 159,
+      "post_warmup": 59,
+      "cr": 80.33333333333333,
+      "body_bytes": 7305,
+      "delayed": [
+        {
+          "idx": 268,
+          "export": 300,
+          "wait_ms": 8000.112483,
+          "visible_ms": 8008.712955,
+          "window": [
+            264,
+            300
+          ],
+          "smape_with": 12.51738,
+          "smape_without": 12.72684
+        }
+      ],
+      "onset_ms": {
+        "n": 4,
+        "p50": 9.4955,
+        "p95": 15.7735,
+        "max": 16.8497
+      },
+      "recovery_ms": {
+        "n": 4,
+        "p50": 9.2965,
+        "p95": 16.5856,
+        "max": 17.7624
+      },
+      "immediate_ms": {
+        "n": 58,
+        "p50": 11.018,
+        "p95": 20.2744,
+        "max": 21.7335
+      },
+      "late_ms": {
+        "n": 1,
+        "p50": 8008.713,
+        "p95": 8008.713,
+        "max": 8008.713
+      },
+      "near_smape": 3.86201,
+      "near_no_late": 3.62394,
+      "decision_to_ack_ms": {
+        "n": 58,
+        "p50": 1.8517,
+        "p95": 2.9228,
+        "max": 3.0512
+      },
+      "decision_to_visible_ms": {
+        "n": 59,
+        "p50": 10.5057,
+        "p95": 20.1864,
+        "max": 21.6671
+      },
+      "queue_and_encoding_ms": {
+        "n": 58,
+        "p50": 0.1806,
+        "p95": 0.2571,
+        "max": 0.3074
+      }
+    }
+  },
+  "input_hash": "6ac9c5be1b5e40f75667771f341ea2be86951ccb710c29f2282141d43cbc1f0c"
+}

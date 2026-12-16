@@ -1,0 +1,17 @@
+{
+  "method": "guard",
+  "inputs": 800,
+  "body_bytes": 21897,
+  "sender_eth0_tx": 90615,
+  "sender_cpu_ms": 235.241128,
+  "receiver_cpu_ms": 172.696545,
+  "sender_maxrss_kib": 23788,
+  "receiver_maxrss_kib": 35780,
+  "steady": {
+    "inputs": 700,
+    "body_bytes": 19405,
+    "sender_eth0_tx": 80069,
+    "sender_cpu_ms": 212.872661,
+    "receiver_cpu_ms": 157.937852
+  }
+}

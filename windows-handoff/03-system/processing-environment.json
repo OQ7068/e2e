@@ -1,0 +1,12 @@
+{
+  "python": "3.13.12 | packaged by Anaconda, Inc. | (main, Feb 24 2026, 16:13:31) [GCC 14.3.0]",
+  "platform": "Linux-6.8.0-60-generic-x86_64-with-glibc2.35",
+  "threads": 1,
+  "streams": 8,
+  "points_per_stream": 5000,
+  "repeats": 5,
+  "seed": 42,
+  "timing": "perf_counter_ns and process_time_ns; GC disabled during scalar timing; input and controllers prebuilt",
+  "added_methods": "first 100 points emitted in full; new controller starts at index 100",
+  "csmon": "10 complete 64-point blocks; encoder includes inline feedback reconstruction and wire packing; decode includes wire parsing"
+}

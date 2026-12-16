@@ -1,0 +1,11 @@
+{
+  "case": "b2",
+  "run": "short-1215165405-m2g",
+  "mode": "replay",
+  "source": "results/short-1215145844-b2",
+  "n": 800,
+  "methods": [
+    "guard"
+  ],
+  "source_sha": "42e33095de14ef1291b15e8a8a0f2abb4cd4171be8a3c3c52c0df3f86456e306"
+}

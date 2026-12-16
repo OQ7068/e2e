@@ -1,0 +1,3 @@
+results/short-1216131513-xp
+running short-1216131513-xp
+{'method': 'perf', 'inputs': 800, 'body_bytes': 70697, 'sender_eth0_tx': 290263, 'sender_cpu_ms': 472.597948, 'receiver_cpu_ms': 528.742766, 'sender_maxrss_kib': 26048, 'receiver_maxrss_kib': 35672, 'steady': {'inputs': 700, 'body_bytes': 58327, 'sender_eth0_tx': 238799, 'sender_cpu_ms': 420.009907, 'receiver_cpu_ms': 470.137392}}

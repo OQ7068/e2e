@@ -1,0 +1,16 @@
+section,method,status,source
+6.3.1,full,historical,short-1215165405-m1f
+6.3.1,guard,historical,short-1215165405-m1g
+6.3.1,tel,historical,short-1215165405-m1t
+6.3.1,adap,historical,short-1216131513-xa
+6.3.1,dmp,historical,short-1216131513-xd
+6.3.1,perf,historical,short-1216131513-xp
+6.3.1,chg,historical,short-1216131513-xc
+6.3.1,fixed,new_measured,short-1216141544-s1f
+6.3.1,sdt,new_measured,short-1216141544-s1s
+6.3.1,csmon,new_preencoded_transfer,csmon/
+6.3.1,physical_storage,snapshot_reload,storage.csv
+6.3.2,point_methods,new_measured,processing-runs.csv
+6.3.2,csmon,new_measured,csmon-processing-runs.csv
+6.3.3,point_methods,historical,mini/memory.csv
+6.3.3,csmon,new_measured,csmon-memory-runs.csv

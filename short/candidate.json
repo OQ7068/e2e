@@ -1,0 +1,35 @@
+{
+  "policy": {
+    "stream_dir": "./streams",
+    "time_col": "timestamp",
+    "value_col": "value",
+    "anomaly_col": "anomaly",
+    "epsilon": 1e-06,
+    "ema_alpha": 0.95,
+    "threshold_beta": 0.95,
+    "warmup_points": 100,
+    "gamma": 6.0,
+    "zeta": 0.5,
+    "d0": 0.05,
+    "delta_calm": 0.1,
+    "L_calm": 5,
+    "heartbeat_active_ratio": 0.5,
+    "weights": {
+      "wI": 0.3,
+      "wD": 0.35,
+      "wB": 0.35
+    },
+    "kappa": 0.85,
+    "sla_limit": 800000.0,
+    "sla_direction": "lower",
+    "lambda_max": 3.0,
+    "lambda_min": 1.0,
+    "heartbeat_min": 5,
+    "heartbeat_max": 18,
+    "heartbeat_active_max": 9,
+    "rho_active": 1.2,
+    "rho_stable": 1.8,
+    "deadband_ratio": 0.0
+  },
+  "period": 5
+}

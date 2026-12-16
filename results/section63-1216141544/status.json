@@ -1,0 +1,13 @@
+{
+  "state": "complete",
+  "completed": [
+    "preflight",
+    "network",
+    "storage",
+    "scalar_processing",
+    "block_processing",
+    "memory",
+    "report"
+  ],
+  "current": null
+}

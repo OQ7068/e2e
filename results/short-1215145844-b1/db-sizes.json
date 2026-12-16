@@ -1,0 +1,17 @@
+[
+  {
+    "method": "full",
+    "rows": 800,
+    "logical_row_bytes": 108800
+  },
+  {
+    "method": "guard",
+    "rows": 175,
+    "logical_row_bytes": 23800
+  },
+  {
+    "method": "tel",
+    "rows": 271,
+    "logical_row_bytes": 36856
+  }
+]

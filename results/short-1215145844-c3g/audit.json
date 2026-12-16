@@ -1,0 +1,64 @@
+{
+  "run": "short-1215145844-c3g",
+  "inputs": 400,
+  "warmup_s": 24.750003205,
+  "near": 72,
+  "interval_ms": {
+    "n": 399,
+    "p50": 250.0002,
+    "p95": 250.1626,
+    "max": 250.5746
+  },
+  "crossings": 8,
+  "methods": {
+    "guard": {
+      "stored": 84,
+      "post_warmup": 64,
+      "cr": 78.66666666666666,
+      "body_bytes": 8018,
+      "delayed": [],
+      "onset_ms": {
+        "n": 4,
+        "p50": 14.6539,
+        "p95": 18.6665,
+        "max": 19.1074
+      },
+      "recovery_ms": {
+        "n": 4,
+        "p50": 9.7281,
+        "p95": 14.1969,
+        "max": 14.4344
+      },
+      "immediate_ms": {
+        "n": 64,
+        "p50": 12.2538,
+        "p95": 20.5421,
+        "max": 21.8662
+      },
+      "late_ms": {
+        "n": 0
+      },
+      "near_smape": 2.32672,
+      "near_no_late": 2.32672,
+      "decision_to_ack_ms": {
+        "n": 64,
+        "p50": 1.8407,
+        "p95": 3.0643,
+        "max": 4.0235
+      },
+      "decision_to_visible_ms": {
+        "n": 64,
+        "p50": 12.2311,
+        "p95": 20.5216,
+        "max": 21.8456
+      },
+      "queue_and_encoding_ms": {
+        "n": 64,
+        "p50": 0.1837,
+        "p95": 0.2926,
+        "max": 0.4431
+      }
+    }
+  },
+  "input_hash": "fc00c8ddac0b9d7e39ccee201b3f3cef2fbc795c05cd5ba6fd243e0c88edd303"
+}

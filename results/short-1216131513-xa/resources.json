@@ -1,0 +1,17 @@
+{
+  "method": "adap",
+  "inputs": 800,
+  "body_bytes": 22938,
+  "sender_eth0_tx": 95452,
+  "sender_cpu_ms": 204.048976,
+  "receiver_cpu_ms": 130.797574,
+  "sender_maxrss_kib": 26220,
+  "receiver_maxrss_kib": 34424,
+  "steady": {
+    "inputs": 700,
+    "body_bytes": 10568,
+    "sender_eth0_tx": 43988,
+    "sender_cpu_ms": 158.011369,
+    "receiver_cpu_ms": 82.648257
+  }
+}

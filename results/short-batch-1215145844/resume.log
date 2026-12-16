@@ -1,0 +1,1980 @@
+
+$ short/quality_v2.py results/short-1215145844-a
+quality short-1215145844-a 4 windows
+
+$ short/run.py results/short-batch-1215145844/b1.json
+results/short-1215145844-b1
+running short-1215145844-b1
+
+$ short/audit.py results/short-1215145844-b1
+{
+  "run": "short-1215145844-b1",
+  "inputs": 800,
+  "warmup_s": 25.000525566,
+  "near": 198,
+  "interval_ms": {
+    "n": 799,
+    "p50": 250.0043,
+    "p95": 250.3868,
+    "max": 251.383
+  },
+  "crossings": 32,
+  "methods": {
+    "full": {
+      "stored": 800,
+      "post_warmup": 700,
+      "cr": 0.0,
+      "body_bytes": 86945,
+      "delayed": [],
+      "onset_ms": {
+        "n": 16,
+        "p50": 13.3693,
+        "p95": 19.5955,
+        "max": 20.9886
+      },
+      "recovery_ms": {
+        "n": 16,
+        "p50": 12.2013,
+        "p95": 20.5096,
+        "max": 20.5817
+      },
+      "immediate_ms": {
+        "n": 700,
+        "p50": 12.2279,
+        "p95": 21.3829,
+        "max": 61.9384
+      },
+      "late_ms": {
+        "n": 0
+      },
+      "near_smape": 0.0,
+      "near_no_late": 0.0,
+      "decision_to_ack_ms": {
+        "n": 700,
+        "p50": 1.3523,
+        "p95": 2.8753,
+        "max": 45.9038
+      },
+      "decision_to_visible_ms": {
+        "n": 700,
+        "p50": 11.5681,
+        "p95": 20.5687,
+        "max": 61.5417
+      },
+      "queue_and_encoding_ms": {
+        "n": 700,
+        "p50": 0.1578,
+        "p95": 0.4282,
+        "max": 1.0958
+      }
+    },
+    "guard": {
+      "stored": 175,
+      "post_warmup": 155,
+      "cr": 77.85714285714286,
+      "body_bytes": 19251,
+      "delayed": [],
+      "onset_ms": {
+        "n": 16,
+        "p50": 13.3693,
+        "p95": 19.5955,
+        "max": 20.9886
+      },
+      "recovery_ms": {
+        "n": 16,
+        "p50": 12.2013,
+        "p95": 20.5096,
+        "max": 20.5817
+      },
+      "immediate_ms": {
+        "n": 155,
+        "p50": 13.0334,
+        "p95": 21.3976,
+        "max": 23.8955
+      },
+      "late_ms": {
+        "n": 0
+      },
+      "near_smape": 2.14418,
+      "near_no_late": 2.14418,
+      "decision_to_ack_ms": {
+        "n": 155,
+        "p50": 1.4825,
+        "p95": 3.0577,
+        "max": 4.6524
+      },
+      "decision_to_visible_ms": {
+        "n": 155,
+        "p50": 12.4314,
+        "p95": 20.5219,
+        "max": 23.0539
+      },
+      "queue_and_encoding_ms": {
+        "n": 155,
+        "p50": 0.1959,
+        "p95": 0.5814,
+        "max": 1.9474
+      }
+    },
+    "tel": {
+      "stored": 271,
+      "post_warmup": 171,
+      "cr": 75.57142857142858,
+      "body_bytes": 19711,
+      "delayed": [
+        {
+          "idx": 122,
+          "export": 124,
+          "wait_ms": 500.377541,
+          "visible_ms": 504.684117,
+          "window": [
+            119,
+            124
+          ],
+          "smape_with": 1.10828,
+          "smape_without": 1.20925
+        },
+        {
+          "idx": 145,
+          "export": 151,
+          "wait_ms": 1500.518852,
+          "visible_ms": 1520.62441,
+          "window": [
+            144,
+            151
+          ],
+          "smape_with": 1.09348,
+          "smape_without": 1.96595
+        },
+        {
+          "idx": 170,
+          "export": 174,
+          "wait_ms": 1000.561887,
+          "visible_ms": 1012.063114,
+          "window": [
+            169,
+            174
+          ],
+          "smape_with": 1.27039,
+          "smape_without": 1.14686
+        },
+        {
+          "idx": 192,
+          "export": 214,
+          "wait_ms": 5500.513443,
+          "visible_ms": 5514.085336,
+          "window": [
+            189,
+            214
+          ],
+          "smape_with": 3.27605,
+          "smape_without": 6.13351
+        },
+        {
+          "idx": 259,
+          "export": 261,
+          "wait_ms": 500.296046,
+          "visible_ms": 514.504871,
+          "window": [
+            256,
+            261
+          ],
+          "smape_with": 1.61292,
+          "smape_without": 1.69963
+        },
+        {
+          "idx": 274,
+          "export": 280,
+          "wait_ms": 1500.786672,
+          "visible_ms": 1505.646166,
+          "window": [
+            272,
+            280
+          ],
+          "smape_with": 1.70849,
+          "smape_without": 1.22648
+        },
+        {
+          "idx": 289,
+          "export": 295,
+          "wait_ms": 1500.361421,
+          "visible_ms": 1508.673401,
+          "window": [
+            287,
+            295
+          ],
+          "smape_with": 1.22636,
+          "smape_without": 3.16412
+        },
+        {
+          "idx": 301,
+          "export": 306,
+          "wait_ms": 1250.486268,
+          "visible_ms": 1260.820993,
+          "window": [
+            297,
+            306
+          ],
+          "smape_with": 2.34418,
+          "smape_without": 14.84733
+        },
+        {
+          "idx": 308,
+          "export": 312,
+          "wait_ms": 1000.266753,
+          "visible_ms": 1016.766697,
+          "window": [
+            307,
+            312
+          ],
+          "smape_with": 0.63619,
+          "smape_without": 0.77927
+        },
+        {
+          "idx": 339,
+          "export": 368,
+          "wait_ms": 7250.403193,
+          "visible_ms": 7261.475049,
+          "window": [
+            334,
+            368
+          ],
+          "smape_with": 3.62784,
+          "smape_without": 4.4987
+        },
+        {
+          "idx": 412,
+          "export": 414,
+          "wait_ms": 500.467882,
+          "visible_ms": 516.341686,
+          "window": [
+            409,
+            414
+          ],
+          "smape_with": 1.88895,
+          "smape_without": 1.6454
+        },
+        {
+          "idx": 427,
+          "export": 432,
+          "wait_ms": 1250.120834,
+          "visible_ms": 1265.227934,
+          "window": [
+            424,
+            432
+          ],
+          "smape_with": 1.73703,
+          "smape_without": 2.27284
+        },
+        {
+          "idx": 441,
+          "export": 447,
+          "wait_ms": 1500.346961,
+          "visible_ms": 1520.403846,
+          "window": [
+            440,
+            447
+          ],
+          "smape_with": 1.81141,
+          "smape_without": 2.16926
+        },
+        {
+          "idx": 457,
+          "export": 461,
+          "wait_ms": 1000.038444,
+          "visible_ms": 1013.118575,
+          "window": [
+            455,
+            461
+          ],
+          "smape_with": 4.54887,
+          "smape_without": 17.69775
+        },
+        {
+          "idx": 561,
+          "export": 563,
+          "wait_ms": 500.588769,
+          "visible_ms": 505.282319,
+          "window": [
+            558,
+            563
+          ],
+          "smape_with": 0.57474,
+          "smape_without": 0.66271
+        },
+        {
+          "idx": 582,
+          "export": 588,
+          "wait_ms": 1500.900953,
+          "visible_ms": 1506.365859,
+          "window": [
+            580,
+            588
+          ],
+          "smape_with": 1.23696,
+          "smape_without": 1.98179
+        },
+        {
+          "idx": 598,
+          "export": 603,
+          "wait_ms": 1250.491082,
+          "visible_ms": 1262.464728,
+          "window": [
+            596,
+            603
+          ],
+          "smape_with": 2.18785,
+          "smape_without": 2.19232
+        },
+        {
+          "idx": 614,
+          "export": 618,
+          "wait_ms": 1001.047454,
+          "visible_ms": 1019.198062,
+          "window": [
+            611,
+            618
+          ],
+          "smape_with": 2.93219,
+          "smape_without": 17.94863
+        },
+        {
+          "idx": 647,
+          "export": 677,
+          "wait_ms": 7501.054186,
+          "visible_ms": 7515.278054,
+          "window": [
+            642,
+            677
+          ],
+          "smape_with": 3.71313,
+          "smape_without": 4.74083
+        }
+      ],
+      "onset_ms": {
+        "n": 16,
+        "p50": 13.3693,
+        "p95": 19.5955,
+        "max": 20.9886
+      },
+      "recovery_ms": {
+        "n": 16,
+        "p50": 12.2013,
+        "p95": 20.5096,
+        "max": 20.5817
+      },
+      "immediate_ms": {
+        "n": 152,
+        "p50": 11.4483,
+        "p95": 21.3439,
+        "max": 23.6001
+      },
+      "late_ms": {
+        "n": 19,
+        "p50": 1262.4647,
+        "p95": 7286.8553,
+        "max": 7515.2781
+      },
+      "near_smape": 1.77157,
+      "near_no_late": 1.96815,
+      "decision_to_ack_ms": {
+        "n": 152,
+        "p50": 1.3971,
+        "p95": 2.9614,
+        "max": 6.5264
+      },
+      "decision_to_visible_ms": {
+        "n": 171,
+        "p50": 11.337,
+        "p95": 20.3179,
+        "max": 22.5706
+      },
+      "queue_and_encoding_ms": {
+        "n": 152,
+        "p50": 0.149,
+        "p95": 0.4061,
+        "max": 0.9678
+      }
+    }
+  },
+  "input_hash": "d36dfe6b2e21b422783582c157fb7c7dc6ef2d526237b6fc57b43c72c6d06f6d"
+}
+
+$ short/visibility.py results/short-1215145844-b1
+96 edges across policies, visible before next: 96
+
+$ short/episodes.py results/short-1215145844-b1
+32 closures 19 delayed False
+
+$ short/quality_v2.py results/short-1215145844-b1
+quality short-1215145844-b1 8 windows
+
+$ short/run.py results/short-batch-1215145844/b2.json
+results/short-1215145844-b2
+running short-1215145844-b2
+
+$ short/audit.py results/short-1215145844-b2
+{
+  "run": "short-1215145844-b2",
+  "inputs": 800,
+  "warmup_s": 25.000489491,
+  "near": 192,
+  "interval_ms": {
+    "n": 799,
+    "p50": 250.0015,
+    "p95": 250.3482,
+    "max": 250.727
+  },
+  "crossings": 30,
+  "methods": {
+    "full": {
+      "stored": 800,
+      "post_warmup": 700,
+      "cr": 0.0,
+      "body_bytes": 86963,
+      "delayed": [],
+      "onset_ms": {
+        "n": 15,
+        "p50": 7.8139,
+        "p95": 19.6794,
+        "max": 20.7081
+      },
+      "recovery_ms": {
+        "n": 15,
+        "p50": 12.9464,
+        "p95": 21.1023,
+        "max": 21.5067
+      },
+      "immediate_ms": {
+        "n": 700,
+        "p50": 12.7036,
+        "p95": 21.7459,
+        "max": 160.6973
+      },
+      "late_ms": {
+        "n": 0
+      },
+      "near_smape": 0.0,
+      "near_no_late": 0.0,
+      "decision_to_ack_ms": {
+        "n": 700,
+        "p50": 1.4129,
+        "p95": 2.8052,
+        "max": 140.7762
+      },
+      "decision_to_visible_ms": {
+        "n": 700,
+        "p50": 12.1954,
+        "p95": 21.1263,
+        "max": 160.3973
+      },
+      "queue_and_encoding_ms": {
+        "n": 700,
+        "p50": 0.1608,
+        "p95": 0.3873,
+        "max": 0.8993
+      }
+    },
+    "guard": {
+      "stored": 175,
+      "post_warmup": 155,
+      "cr": 77.85714285714286,
+      "body_bytes": 19250,
+      "delayed": [],
+      "onset_ms": {
+        "n": 15,
+        "p50": 10.8842,
+        "p95": 21.7933,
+        "max": 24.3253
+      },
+      "recovery_ms": {
+        "n": 15,
+        "p50": 12.9464,
+        "p95": 21.1023,
+        "max": 21.5067
+      },
+      "immediate_ms": {
+        "n": 155,
+        "p50": 12.3502,
+        "p95": 21.6375,
+        "max": 112.3719
+      },
+      "late_ms": {
+        "n": 0
+      },
+      "near_smape": 2.01915,
+      "near_no_late": 2.01915,
+      "decision_to_ack_ms": {
+        "n": 155,
+        "p50": 1.3896,
+        "p95": 2.9247,
+        "max": 92.6219
+      },
+      "decision_to_visible_ms": {
+        "n": 155,
+        "p50": 12.0133,
+        "p95": 21.1763,
+        "max": 111.9164
+      },
+      "queue_and_encoding_ms": {
+        "n": 155,
+        "p50": 0.1777,
+        "p95": 0.5613,
+        "max": 0.8417
+      }
+    },
+    "tel": {
+      "stored": 274,
+      "post_warmup": 174,
+      "cr": 75.14285714285714,
+      "body_bytes": 19926,
+      "delayed": [
+        {
+          "idx": 110,
+          "export": 112,
+          "wait_ms": 500.499944,
+          "visible_ms": 518.322015,
+          "window": [
+            107,
+            112
+          ],
+          "smape_with": 0.49293,
+          "smape_without": 0.60649
+        },
+        {
+          "idx": 118,
+          "export": 119,
+          "wait_ms": 250.334046,
+          "visible_ms": 266.712997,
+          "window": [
+            114,
+            119
+          ],
+          "smape_with": 1.6509,
+          "smape_without": 1.33244
+        },
+        {
+          "idx": 124,
+          "export": 125,
+          "wait_ms": 250.620854,
+          "visible_ms": 271.924084,
+          "window": [
+            120,
+            125
+          ],
+          "smape_with": 0.60438,
+          "smape_without": 0.72453
+        },
+        {
+          "idx": 129,
+          "export": 132,
+          "wait_ms": 750.119457,
+          "visible_ms": 768.268137,
+          "window": [
+            127,
+            132
+          ],
+          "smape_with": 1.01691,
+          "smape_without": 2.03026
+        },
+        {
+          "idx": 141,
+          "export": 147,
+          "wait_ms": 1500.264261,
+          "visible_ms": 1504.85048,
+          "window": [
+            139,
+            147
+          ],
+          "smape_with": 0.73889,
+          "smape_without": 3.11392
+        },
+        {
+          "idx": 166,
+          "export": 167,
+          "wait_ms": 249.950771,
+          "visible_ms": 254.038611,
+          "window": [
+            162,
+            167
+          ],
+          "smape_with": 3.26732,
+          "smape_without": 3.24922
+        },
+        {
+          "idx": 171,
+          "export": 175,
+          "wait_ms": 1000.593366,
+          "visible_ms": 1014.78775,
+          "window": [
+            169,
+            175
+          ],
+          "smape_with": 2.10272,
+          "smape_without": 21.2216
+        },
+        {
+          "idx": 199,
+          "export": 222,
+          "wait_ms": 5750.400258,
+          "visible_ms": 5760.586261,
+          "window": [
+            196,
+            222
+          ],
+          "smape_with": 3.53133,
+          "smape_without": 6.28586
+        },
+        {
+          "idx": 262,
+          "export": 263,
+          "wait_ms": 250.247841,
+          "visible_ms": 271.34194,
+          "window": [
+            258,
+            263
+          ],
+          "smape_with": 0.59587,
+          "smape_without": 0.7061
+        },
+        {
+          "idx": 266,
+          "export": 269,
+          "wait_ms": 750.541954,
+          "visible_ms": 756.31334,
+          "window": [
+            264,
+            269
+          ],
+          "smape_with": 1.02554,
+          "smape_without": 1.9966
+        },
+        {
+          "idx": 278,
+          "export": 284,
+          "wait_ms": 1500.591313,
+          "visible_ms": 1510.280486,
+          "window": [
+            276,
+            284
+          ],
+          "smape_with": 1.72816,
+          "smape_without": 1.25058
+        },
+        {
+          "idx": 293,
+          "export": 299,
+          "wait_ms": 1500.33687,
+          "visible_ms": 1515.12986,
+          "window": [
+            291,
+            299
+          ],
+          "smape_with": 1.4842,
+          "smape_without": 3.23784
+        },
+        {
+          "idx": 309,
+          "export": 312,
+          "wait_ms": 750.515763,
+          "visible_ms": 771.583055,
+          "window": [
+            306,
+            312
+          ],
+          "smape_with": 4.31965,
+          "smape_without": 19.98493
+        },
+        {
+          "idx": 336,
+          "export": 357,
+          "wait_ms": 5250.110356,
+          "visible_ms": 5270.704276,
+          "window": [
+            333,
+            357
+          ],
+          "smape_with": 2.87362,
+          "smape_without": 5.5578
+        },
+        {
+          "idx": 403,
+          "export": 404,
+          "wait_ms": 250.551212,
+          "visible_ms": 268.32871,
+          "window": [
+            399,
+            404
+          ],
+          "smape_with": 1.19368,
+          "smape_without": 1.55057
+        },
+        {
+          "idx": 423,
+          "export": 429,
+          "wait_ms": 1500.449034,
+          "visible_ms": 1514.480214,
+          "window": [
+            421,
+            429
+          ],
+          "smape_with": 1.67259,
+          "smape_without": 1.20766
+        },
+        {
+          "idx": 443,
+          "export": 448,
+          "wait_ms": 1250.353622,
+          "visible_ms": 1254.162137,
+          "window": [
+            442,
+            448
+          ],
+          "smape_with": 4.13504,
+          "smape_without": 12.46207
+        },
+        {
+          "idx": 474,
+          "export": 501,
+          "wait_ms": 6751.141672,
+          "visible_ms": 6761.6189,
+          "window": [
+            470,
+            501
+          ],
+          "smape_with": 2.9315,
+          "smape_without": 3.63981
+        },
+        {
+          "idx": 562,
+          "export": 569,
+          "wait_ms": 1751.242742,
+          "visible_ms": 1758.202523,
+          "window": [
+            561,
+            569
+          ],
+          "smape_with": 1.90324,
+          "smape_without": 1.44213
+        },
+        {
+          "idx": 577,
+          "export": 584,
+          "wait_ms": 1750.929941,
+          "visible_ms": 1766.467798,
+          "window": [
+            576,
+            584
+          ],
+          "smape_with": 1.04456,
+          "smape_without": 3.40553
+        },
+        {
+          "idx": 591,
+          "export": 596,
+          "wait_ms": 1251.403291,
+          "visible_ms": 1260.932648,
+          "window": [
+            588,
+            596
+          ],
+          "smape_with": 1.31971,
+          "smape_without": 17.22974
+        }
+      ],
+      "onset_ms": {
+        "n": 15,
+        "p50": 7.8139,
+        "p95": 19.6794,
+        "max": 20.7081
+      },
+      "recovery_ms": {
+        "n": 15,
+        "p50": 12.9464,
+        "p95": 21.1023,
+        "max": 21.5067
+      },
+      "immediate_ms": {
+        "n": 153,
+        "p50": 12.5922,
+        "p95": 21.9507,
+        "max": 23.7099
+      },
+      "late_ms": {
+        "n": 21,
+        "p50": 1254.1621,
+        "p95": 5760.5863,
+        "max": 6761.6189
+      },
+      "near_smape": 1.69845,
+      "near_no_late": 2.02938,
+      "decision_to_ack_ms": {
+        "n": 153,
+        "p50": 1.4748,
+        "p95": 2.9779,
+        "max": 3.9423
+      },
+      "decision_to_visible_ms": {
+        "n": 174,
+        "p50": 12.1749,
+        "p95": 21.2863,
+        "max": 22.505
+      },
+      "queue_and_encoding_ms": {
+        "n": 153,
+        "p50": 0.159,
+        "p95": 0.4101,
+        "max": 0.6595
+      }
+    }
+  },
+  "input_hash": "28c999384337d679bb776c078bf35356f2da98cb1db3b07aace29b42d6956b5d"
+}
+
+$ short/visibility.py results/short-1215145844-b2
+90 edges across policies, visible before next: 90
+
+$ short/episodes.py results/short-1215145844-b2
+33 closures 21 delayed True
+
+$ short/quality_v2.py results/short-1215145844-b2
+quality short-1215145844-b2 8 windows
+
+$ short/run.py results/short-batch-1215145844/b3.json
+results/short-1215145844-b3
+running short-1215145844-b3
+
+$ short/audit.py results/short-1215145844-b3
+{
+  "run": "short-1215145844-b3",
+  "inputs": 800,
+  "warmup_s": 25.000343325,
+  "near": 193,
+  "interval_ms": {
+    "n": 799,
+    "p50": 250.0018,
+    "p95": 250.3434,
+    "max": 251.1194
+  },
+  "crossings": 34,
+  "methods": {
+    "full": {
+      "stored": 800,
+      "post_warmup": 700,
+      "cr": 0.0,
+      "body_bytes": 86945,
+      "delayed": [],
+      "onset_ms": {
+        "n": 17,
+        "p50": 9.9355,
+        "p95": 22.038,
+        "max": 23.5177
+      },
+      "recovery_ms": {
+        "n": 17,
+        "p50": 6.9014,
+        "p95": 20.0702,
+        "max": 20.7924
+      },
+      "immediate_ms": {
+        "n": 700,
+        "p50": 12.4573,
+        "p95": 21.6379,
+        "max": 162.6128
+      },
+      "late_ms": {
+        "n": 0
+      },
+      "near_smape": 0.0,
+      "near_no_late": 0.0,
+      "decision_to_ack_ms": {
+        "n": 700,
+        "p50": 1.4168,
+        "p95": 2.8262,
+        "max": 153.1524
+      },
+      "decision_to_visible_ms": {
+        "n": 700,
+        "p50": 11.8725,
+        "p95": 20.9973,
+        "max": 161.8012
+      },
+      "queue_and_encoding_ms": {
+        "n": 700,
+        "p50": 0.1657,
+        "p95": 0.3422,
+        "max": 0.7644
+      }
+    },
+    "guard": {
+      "stored": 175,
+      "post_warmup": 155,
+      "cr": 77.85714285714286,
+      "body_bytes": 19250,
+      "delayed": [],
+      "onset_ms": {
+        "n": 17,
+        "p50": 9.9355,
+        "p95": 22.038,
+        "max": 23.5177
+      },
+      "recovery_ms": {
+        "n": 17,
+        "p50": 6.9014,
+        "p95": 20.0702,
+        "max": 20.7924
+      },
+      "immediate_ms": {
+        "n": 155,
+        "p50": 12.8726,
+        "p95": 22.015,
+        "max": 23.6614
+      },
+      "late_ms": {
+        "n": 0
+      },
+      "near_smape": 1.91924,
+      "near_no_late": 1.91924,
+      "decision_to_ack_ms": {
+        "n": 155,
+        "p50": 1.3409,
+        "p95": 3.099,
+        "max": 4.6361
+      },
+      "decision_to_visible_ms": {
+        "n": 155,
+        "p50": 12.2496,
+        "p95": 21.5897,
+        "max": 22.8951
+      },
+      "queue_and_encoding_ms": {
+        "n": 155,
+        "p50": 0.1866,
+        "p95": 0.546,
+        "max": 0.948
+      }
+    },
+    "tel": {
+      "stored": 275,
+      "post_warmup": 175,
+      "cr": 75.0,
+      "body_bytes": 20192,
+      "delayed": [
+        {
+          "idx": 112,
+          "export": 115,
+          "wait_ms": 750.390093,
+          "visible_ms": 770.824663,
+          "window": [
+            110,
+            115
+          ],
+          "smape_with": 0.23547,
+          "smape_without": 0.69326
+        },
+        {
+          "idx": 120,
+          "export": 121,
+          "wait_ms": 250.522224,
+          "visible_ms": 255.664294,
+          "window": [
+            116,
+            121
+          ],
+          "smape_with": 1.09949,
+          "smape_without": 1.10307
+        },
+        {
+          "idx": 126,
+          "export": 128,
+          "wait_ms": 500.29295,
+          "visible_ms": 502.880142,
+          "window": [
+            123,
+            128
+          ],
+          "smape_with": 0.58362,
+          "smape_without": 0.69831
+        },
+        {
+          "idx": 131,
+          "export": 134,
+          "wait_ms": 750.060926,
+          "visible_ms": 757.677074,
+          "window": [
+            129,
+            134
+          ],
+          "smape_with": 0.37514,
+          "smape_without": 0.91956
+        },
+        {
+          "idx": 144,
+          "export": 149,
+          "wait_ms": 1250.341568,
+          "visible_ms": 1262.949016,
+          "window": [
+            141,
+            149
+          ],
+          "smape_with": 1.3385,
+          "smape_without": 1.8052
+        },
+        {
+          "idx": 158,
+          "export": 165,
+          "wait_ms": 1750.061028,
+          "visible_ms": 1758.125375,
+          "window": [
+            157,
+            165
+          ],
+          "smape_with": 1.07077,
+          "smape_without": 1.93097
+        },
+        {
+          "idx": 168,
+          "export": 172,
+          "wait_ms": 1000.386828,
+          "visible_ms": 1004.434463,
+          "window": [
+            166,
+            172
+          ],
+          "smape_with": 3.40939,
+          "smape_without": 18.66584
+        },
+        {
+          "idx": 289,
+          "export": 294,
+          "wait_ms": 1250.080277,
+          "visible_ms": 1252.051584,
+          "window": [
+            287,
+            294
+          ],
+          "smape_with": 1.67218,
+          "smape_without": 1.12081
+        },
+        {
+          "idx": 303,
+          "export": 309,
+          "wait_ms": 1500.585434,
+          "visible_ms": 1506.403866,
+          "window": [
+            302,
+            309
+          ],
+          "smape_with": 1.10757,
+          "smape_without": 3.31966
+        },
+        {
+          "idx": 317,
+          "export": 320,
+          "wait_ms": 750.362524,
+          "visible_ms": 756.101877,
+          "window": [
+            315,
+            320
+          ],
+          "smape_with": 5.52847,
+          "smape_without": 15.70515
+        },
+        {
+          "idx": 350,
+          "export": 380,
+          "wait_ms": 7500.645586,
+          "visible_ms": 7521.007338,
+          "window": [
+            345,
+            380
+          ],
+          "smape_with": 3.53308,
+          "smape_without": 4.54724
+        },
+        {
+          "idx": 426,
+          "export": 429,
+          "wait_ms": 750.411277,
+          "visible_ms": 770.344695,
+          "window": [
+            424,
+            429
+          ],
+          "smape_with": 1.46486,
+          "smape_without": 1.52288
+        },
+        {
+          "idx": 445,
+          "export": 451,
+          "wait_ms": 1500.452993,
+          "visible_ms": 1502.662705,
+          "window": [
+            444,
+            451
+          ],
+          "smape_with": 0.90579,
+          "smape_without": 1.89234
+        },
+        {
+          "idx": 461,
+          "export": 466,
+          "wait_ms": 1250.358824,
+          "visible_ms": 1256.861943,
+          "window": [
+            459,
+            466
+          ],
+          "smape_with": 0.82877,
+          "smape_without": 1.53464
+        },
+        {
+          "idx": 472,
+          "export": 476,
+          "wait_ms": 1000.209246,
+          "visible_ms": 1017.566856,
+          "window": [
+            470,
+            476
+          ],
+          "smape_with": 3.54375,
+          "smape_without": 22.72334
+        },
+        {
+          "idx": 507,
+          "export": 537,
+          "wait_ms": 7500.762401,
+          "visible_ms": 7519.764427,
+          "window": [
+            502,
+            537
+          ],
+          "smape_with": 3.585,
+          "smape_without": 4.59408
+        },
+        {
+          "idx": 587,
+          "export": 590,
+          "wait_ms": 751.174681,
+          "visible_ms": 762.428379,
+          "window": [
+            585,
+            590
+          ],
+          "smape_with": 0.35471,
+          "smape_without": 0.93523
+        },
+        {
+          "idx": 600,
+          "export": 605,
+          "wait_ms": 1250.775229,
+          "visible_ms": 1268.442631,
+          "window": [
+            597,
+            605
+          ],
+          "smape_with": 1.25257,
+          "smape_without": 1.78219
+        },
+        {
+          "idx": 649,
+          "export": 672,
+          "wait_ms": 5751.249326,
+          "visible_ms": 5756.338151,
+          "window": [
+            645,
+            672
+          ],
+          "smape_with": 3.76086,
+          "smape_without": 5.80662
+        }
+      ],
+      "onset_ms": {
+        "n": 17,
+        "p50": 9.7131,
+        "p95": 20.1614,
+        "max": 21.6681
+      },
+      "recovery_ms": {
+        "n": 17,
+        "p50": 6.9014,
+        "p95": 20.0702,
+        "max": 20.7924
+      },
+      "immediate_ms": {
+        "n": 156,
+        "p50": 11.5793,
+        "p95": 21.2046,
+        "max": 135.4383
+      },
+      "late_ms": {
+        "n": 19,
+        "p50": 1252.0516,
+        "p95": 7519.8887,
+        "max": 7521.0073
+      },
+      "near_smape": 1.59273,
+      "near_no_late": 1.76923,
+      "decision_to_ack_ms": {
+        "n": 156,
+        "p50": 1.2678,
+        "p95": 2.9525,
+        "max": 118.6732
+      },
+      "decision_to_visible_ms": {
+        "n": 175,
+        "p50": 10.9473,
+        "p95": 20.4346,
+        "max": 134.5826
+      },
+      "queue_and_encoding_ms": {
+        "n": 156,
+        "p50": 0.1515,
+        "p95": 0.4217,
+        "max": 0.6656
+      }
+    }
+  },
+  "input_hash": "ecb9e72a706de983889855e712fd165baa396232e44be146350413c8c5369ef5"
+}
+
+$ short/visibility.py results/short-1215145844-b3
+102 edges across policies, visible before next: 102
+
+$ short/episodes.py results/short-1215145844-b3
+34 closures 19 delayed False
+
+$ short/quality_v2.py results/short-1215145844-b3
+quality short-1215145844-b3 8 windows
+
+$ short/run.py results/short-batch-1215145844/c1f.json
+results/short-1215145844-c1f
+running short-1215145844-c1f
+
+$ short/audit.py results/short-1215145844-c1f
+{
+  "run": "short-1215145844-c1f",
+  "inputs": 400,
+  "warmup_s": 24.749979315,
+  "near": 72,
+  "interval_ms": {
+    "n": 399,
+    "p50": 250.0038,
+    "p95": 250.204,
+    "max": 250.9429
+  },
+  "crossings": 8,
+  "methods": {
+    "full": {
+      "stored": 400,
+      "post_warmup": 300,
+      "cr": 0.0,
+      "body_bytes": 37601,
+      "delayed": [],
+      "onset_ms": {
+        "n": 4,
+        "p50": 12.6627,
+        "p95": 18.2663,
+        "max": 19.0419
+      },
+      "recovery_ms": {
+        "n": 4,
+        "p50": 9.3669,
+        "p95": 20.0547,
+        "max": 21.6669
+      },
+      "immediate_ms": {
+        "n": 300,
+        "p50": 12.1827,
+        "p95": 21.3496,
+        "max": 435.4343
+      },
+      "late_ms": {
+        "n": 0
+      },
+      "near_smape": 0.0,
+      "near_no_late": 0.0,
+      "decision_to_ack_ms": {
+        "n": 300,
+        "p50": 1.8565,
+        "p95": 2.9325,
+        "max": 415.6793
+      },
+      "decision_to_visible_ms": {
+        "n": 300,
+        "p50": 12.1709,
+        "p95": 21.3324,
+        "max": 435.417
+      },
+      "queue_and_encoding_ms": {
+        "n": 300,
+        "p50": 0.1803,
+        "p95": 0.265,
+        "max": 166.3596
+      }
+    }
+  },
+  "input_hash": "9b12aef9d7be10e8b1f72d95bf339219f1131c184cc06dac17f0b03e274abe22"
+}
+
+$ short/visibility.py results/short-1215145844-c1f
+8 edges across policies, visible before next: 8
+
+$ short/resources.py results/short-1215145844-c1f
+{'method': 'full', 'inputs': 400, 'body_bytes': 50071, 'sender_eth0_tx': 193749, 'sender_cpu_ms': 279.687801, 'receiver_cpu_ms': 317.251668, 'sender_maxrss_kib': 23860, 'receiver_maxrss_kib': 35844, 'steady': {'inputs': 300, 'body_bytes': 37601, 'sender_eth0_tx': 142185, 'sender_cpu_ms': 230.938773, 'receiver_cpu_ms': 263.842745}}
+
+$ short/run.py results/short-batch-1215145844/c1g.json
+results/short-1215145844-c1g
+running short-1215145844-c1g
+
+$ short/audit.py results/short-1215145844-c1g
+{
+  "run": "short-1215145844-c1g",
+  "inputs": 400,
+  "warmup_s": 24.749990573,
+  "near": 72,
+  "interval_ms": {
+    "n": 399,
+    "p50": 250.0036,
+    "p95": 250.1909,
+    "max": 251.2972
+  },
+  "crossings": 8,
+  "methods": {
+    "guard": {
+      "stored": 84,
+      "post_warmup": 64,
+      "cr": 78.66666666666666,
+      "body_bytes": 8018,
+      "delayed": [],
+      "onset_ms": {
+        "n": 4,
+        "p50": 8.8315,
+        "p95": 13.6144,
+        "max": 14.1029
+      },
+      "recovery_ms": {
+        "n": 4,
+        "p50": 16.0757,
+        "p95": 21.2432,
+        "max": 21.646
+      },
+      "immediate_ms": {
+        "n": 64,
+        "p50": 11.5563,
+        "p95": 20.1934,
+        "max": 21.8894
+      },
+      "late_ms": {
+        "n": 0
+      },
+      "near_smape": 2.32679,
+      "near_no_late": 2.32679,
+      "decision_to_ack_ms": {
+        "n": 64,
+        "p50": 1.7628,
+        "p95": 2.9499,
+        "max": 3.2486
+      },
+      "decision_to_visible_ms": {
+        "n": 64,
+        "p50": 11.5425,
+        "p95": 20.1728,
+        "max": 21.8562
+      },
+      "queue_and_encoding_ms": {
+        "n": 64,
+        "p50": 0.1696,
+        "p95": 0.2365,
+        "max": 0.4975
+      }
+    }
+  },
+  "input_hash": "a7f64f11431debeb9d378187cf1bd3faa747b5c5b79c2f99c7a835b98d2f75ff"
+}
+
+$ short/visibility.py results/short-1215145844-c1g
+8 edges across policies, visible before next: 8
+
+$ short/resources.py results/short-1215145844-c1g
+{'method': 'guard', 'inputs': 400, 'body_bytes': 10511, 'sender_eth0_tx': 43725, 'sender_cpu_ms': 100.87061, 'receiver_cpu_ms': 67.939538, 'sender_maxrss_kib': 23544, 'receiver_maxrss_kib': 34980, 'steady': {'inputs': 300, 'body_bytes': 8018, 'sender_eth0_tx': 33178, 'sender_cpu_ms': 81.505506, 'receiver_cpu_ms': 55.902754}}
+
+$ short/run.py results/short-batch-1215145844/c1t.json
+results/short-1215145844-c1t
+running short-1215145844-c1t
+
+$ short/audit.py results/short-1215145844-c1t
+{
+  "run": "short-1215145844-c1t",
+  "inputs": 400,
+  "warmup_s": 24.750277818,
+  "near": 72,
+  "interval_ms": {
+    "n": 399,
+    "p50": 250.0037,
+    "p95": 250.2062,
+    "max": 251.7657
+  },
+  "crossings": 8,
+  "methods": {
+    "tel": {
+      "stored": 159,
+      "post_warmup": 59,
+      "cr": 80.33333333333333,
+      "body_bytes": 7305,
+      "delayed": [
+        {
+          "idx": 268,
+          "export": 300,
+          "wait_ms": 8000.101428,
+          "visible_ms": 8012.700022,
+          "window": [
+            264,
+            300
+          ],
+          "smape_with": 12.51755,
+          "smape_without": 12.72703
+        }
+      ],
+      "onset_ms": {
+        "n": 4,
+        "p50": 15.7652,
+        "p95": 18.8946,
+        "max": 19.2963
+      },
+      "recovery_ms": {
+        "n": 4,
+        "p50": 10.0963,
+        "p95": 13.88,
+        "max": 14.094
+      },
+      "immediate_ms": {
+        "n": 58,
+        "p50": 12.6258,
+        "p95": 20.869,
+        "max": 22.2643
+      },
+      "late_ms": {
+        "n": 1,
+        "p50": 8012.7,
+        "p95": 8012.7,
+        "max": 8012.7
+      },
+      "near_smape": 3.86277,
+      "near_no_late": 3.6247,
+      "decision_to_ack_ms": {
+        "n": 58,
+        "p50": 1.7886,
+        "p95": 2.9866,
+        "max": 3.4874
+      },
+      "decision_to_visible_ms": {
+        "n": 59,
+        "p50": 12.5986,
+        "p95": 20.7513,
+        "max": 22.1383
+      },
+      "queue_and_encoding_ms": {
+        "n": 58,
+        "p50": 0.182,
+        "p95": 0.2902,
+        "max": 0.4777
+      }
+    }
+  },
+  "input_hash": "8c4c01bd21fb8be61913b42e23639d37ca4af0c781f1efd33fa81569c8ad0fd9"
+}
+
+$ short/visibility.py results/short-1215145844-c1t
+8 edges across policies, visible before next: 8
+
+$ short/resources.py results/short-1215145844-c1t
+{'method': 'tel', 'inputs': 400, 'body_bytes': 19775, 'sender_eth0_tx': 81701, 'sender_cpu_ms': 142.358187, 'receiver_cpu_ms': 106.187663, 'sender_maxrss_kib': 23516, 'receiver_maxrss_kib': 35408, 'steady': {'inputs': 300, 'body_bytes': 7305, 'sender_eth0_tx': 30137, 'sender_cpu_ms': 89.500181, 'receiver_cpu_ms': 52.129963}}
+
+$ short/run.py results/short-batch-1215145844/c2g.json
+results/short-1215145844-c2g
+running short-1215145844-c2g
+
+$ short/audit.py results/short-1215145844-c2g
+{
+  "run": "short-1215145844-c2g",
+  "inputs": 400,
+  "warmup_s": 24.749977813,
+  "near": 72,
+  "interval_ms": {
+    "n": 399,
+    "p50": 250.0004,
+    "p95": 250.1656,
+    "max": 251.2597
+  },
+  "crossings": 8,
+  "methods": {
+    "guard": {
+      "stored": 84,
+      "post_warmup": 64,
+      "cr": 78.66666666666666,
+      "body_bytes": 8018,
+      "delayed": [],
+      "onset_ms": {
+        "n": 4,
+        "p50": 13.4453,
+        "p95": 18.2895,
+        "max": 18.3443
+      },
+      "recovery_ms": {
+        "n": 4,
+        "p50": 17.648,
+        "p95": 20.8128,
+        "max": 21.1606
+      },
+      "immediate_ms": {
+        "n": 64,
+        "p50": 12.1871,
+        "p95": 21.0319,
+        "max": 33.7645
+      },
+      "late_ms": {
+        "n": 0
+      },
+      "near_smape": 2.32672,
+      "near_no_late": 2.32672,
+      "decision_to_ack_ms": {
+        "n": 64,
+        "p50": 1.8744,
+        "p95": 2.5328,
+        "max": 15.7806
+      },
+      "decision_to_visible_ms": {
+        "n": 64,
+        "p50": 12.1727,
+        "p95": 21.0161,
+        "max": 33.7473
+      },
+      "queue_and_encoding_ms": {
+        "n": 64,
+        "p50": 0.1659,
+        "p95": 0.251,
+        "max": 0.3546
+      }
+    }
+  },
+  "input_hash": "c8da6096417fb6d68cd6868a00748c6cf0fbbdaedc8dafbe8f36bf72977e78aa"
+}
+
+$ short/visibility.py results/short-1215145844-c2g
+8 edges across policies, visible before next: 8
+
+$ short/resources.py results/short-1215145844-c2g
+{'method': 'guard', 'inputs': 400, 'body_bytes': 10511, 'sender_eth0_tx': 43725, 'sender_cpu_ms': 101.376927, 'receiver_cpu_ms': 70.174077, 'sender_maxrss_kib': 24312, 'receiver_maxrss_kib': 34712, 'steady': {'inputs': 300, 'body_bytes': 8018, 'sender_eth0_tx': 33178, 'sender_cpu_ms': 77.099835, 'receiver_cpu_ms': 52.967551}}
+
+$ short/run.py results/short-batch-1215145844/c2t.json
+results/short-1215145844-c2t
+running short-1215145844-c2t
+
+$ short/audit.py results/short-1215145844-c2t
+{
+  "run": "short-1215145844-c2t",
+  "inputs": 400,
+  "warmup_s": 24.749801891,
+  "near": 72,
+  "interval_ms": {
+    "n": 399,
+    "p50": 250.0001,
+    "p95": 250.2026,
+    "max": 250.4802
+  },
+  "crossings": 8,
+  "methods": {
+    "tel": {
+      "stored": 159,
+      "post_warmup": 59,
+      "cr": 80.33333333333333,
+      "body_bytes": 7305,
+      "delayed": [
+        {
+          "idx": 268,
+          "export": 300,
+          "wait_ms": 8000.280496,
+          "visible_ms": 8018.444983,
+          "window": [
+            264,
+            300
+          ],
+          "smape_with": 12.51831,
+          "smape_without": 12.72749
+        }
+      ],
+      "onset_ms": {
+        "n": 4,
+        "p50": 10.8666,
+        "p95": 20.9522,
+        "max": 22.212
+      },
+      "recovery_ms": {
+        "n": 4,
+        "p50": 15.3658,
+        "p95": 20.6009,
+        "max": 21.0175
+      },
+      "immediate_ms": {
+        "n": 58,
+        "p50": 12.832,
+        "p95": 21.1888,
+        "max": 22.212
+      },
+      "late_ms": {
+        "n": 1,
+        "p50": 8018.445,
+        "p95": 8018.445,
+        "max": 8018.445
+      },
+      "near_smape": 3.86218,
+      "near_no_late": 3.62397,
+      "decision_to_ack_ms": {
+        "n": 58,
+        "p50": 1.9943,
+        "p95": 2.9589,
+        "max": 3.7952
+      },
+      "decision_to_visible_ms": {
+        "n": 59,
+        "p50": 13.0586,
+        "p95": 21.0546,
+        "max": 22.1324
+      },
+      "queue_and_encoding_ms": {
+        "n": 58,
+        "p50": 0.1888,
+        "p95": 0.2665,
+        "max": 0.323
+      }
+    }
+  },
+  "input_hash": "9373cc805533ea990b80987bba4140bfde9b772f4f04349ea9f985ebab2a4686"
+}
+
+$ short/visibility.py results/short-1215145844-c2t
+8 edges across policies, visible before next: 8
+
+$ short/resources.py results/short-1215145844-c2t
+{'method': 'tel', 'inputs': 400, 'body_bytes': 19775, 'sender_eth0_tx': 81701, 'sender_cpu_ms': 149.278356, 'receiver_cpu_ms': 114.024454, 'sender_maxrss_kib': 23704, 'receiver_maxrss_kib': 35096, 'steady': {'inputs': 300, 'body_bytes': 7305, 'sender_eth0_tx': 30137, 'sender_cpu_ms': 93.264988, 'receiver_cpu_ms': 54.920714}}
+
+$ short/run.py results/short-batch-1215145844/c2f.json
+results/short-1215145844-c2f
+running short-1215145844-c2f
+
+$ short/audit.py results/short-1215145844-c2f
+{
+  "run": "short-1215145844-c2f",
+  "inputs": 400,
+  "warmup_s": 24.749991957,
+  "near": 72,
+  "interval_ms": {
+    "n": 399,
+    "p50": 250.0021,
+    "p95": 250.2269,
+    "max": 251.2578
+  },
+  "crossings": 8,
+  "methods": {
+    "full": {
+      "stored": 400,
+      "post_warmup": 300,
+      "cr": 0.0,
+      "body_bytes": 37601,
+      "delayed": [],
+      "onset_ms": {
+        "n": 4,
+        "p50": 15.6536,
+        "p95": 17.6137,
+        "max": 17.7636
+      },
+      "recovery_ms": {
+        "n": 4,
+        "p50": 12.2592,
+        "p95": 17.0986,
+        "max": 17.4122
+      },
+      "immediate_ms": {
+        "n": 300,
+        "p50": 12.1936,
+        "p95": 21.5617,
+        "max": 52.1296
+      },
+      "late_ms": {
+        "n": 0
+      },
+      "near_smape": 0.0,
+      "near_no_late": 0.0,
+      "decision_to_ack_ms": {
+        "n": 300,
+        "p50": 1.8325,
+        "p95": 3.0873,
+        "max": 38.2195
+      },
+      "decision_to_visible_ms": {
+        "n": 300,
+        "p50": 12.1759,
+        "p95": 21.5452,
+        "max": 52.1187
+      },
+      "queue_and_encoding_ms": {
+        "n": 300,
+        "p50": 0.1862,
+        "p95": 0.298,
+        "max": 1.1561
+      }
+    }
+  },
+  "input_hash": "185f241e7c27c36ae97a2f438c3ff9c55ffd7f198d14dcdcddf1251d7409499a"
+}
+
+$ short/visibility.py results/short-1215145844-c2f
+8 edges across policies, visible before next: 8
+
+$ short/resources.py results/short-1215145844-c2f
+{'method': 'full', 'inputs': 400, 'body_bytes': 50071, 'sender_eth0_tx': 205893, 'sender_cpu_ms': 292.759815, 'receiver_cpu_ms': 347.938596, 'sender_maxrss_kib': 24120, 'receiver_maxrss_kib': 35972, 'steady': {'inputs': 300, 'body_bytes': 37601, 'sender_eth0_tx': 154329, 'sender_cpu_ms': 239.177945, 'receiver_cpu_ms': 286.424719}}
+
+$ short/run.py results/short-batch-1215145844/c3t.json
+results/short-1215145844-c3t
+running short-1215145844-c3t
+
+$ short/audit.py results/short-1215145844-c3t
+{
+  "run": "short-1215145844-c3t",
+  "inputs": 400,
+  "warmup_s": 24.749975554,
+  "near": 72,
+  "interval_ms": {
+    "n": 399,
+    "p50": 249.9994,
+    "p95": 250.1884,
+    "max": 250.7829
+  },
+  "crossings": 8,
+  "methods": {
+    "tel": {
+      "stored": 159,
+      "post_warmup": 59,
+      "cr": 80.33333333333333,
+      "body_bytes": 7305,
+      "delayed": [
+        {
+          "idx": 268,
+          "export": 300,
+          "wait_ms": 8000.112483,
+          "visible_ms": 8008.712955,
+          "window": [
+            264,
+            300
+          ],
+          "smape_with": 12.51738,
+          "smape_without": 12.72684
+        }
+      ],
+      "onset_ms": {
+        "n": 4,
+        "p50": 9.4955,
+        "p95": 15.7735,
+        "max": 16.8497
+      },
+      "recovery_ms": {
+        "n": 4,
+        "p50": 9.2965,
+        "p95": 16.5856,
+        "max": 17.7624
+      },
+      "immediate_ms": {
+        "n": 58,
+        "p50": 11.018,
+        "p95": 20.2744,
+        "max": 21.7335
+      },
+      "late_ms": {
+        "n": 1,
+        "p50": 8008.713,
+        "p95": 8008.713,
+        "max": 8008.713
+      },
+      "near_smape": 3.86201,
+      "near_no_late": 3.62394,
+      "decision_to_ack_ms": {
+        "n": 58,
+        "p50": 1.8517,
+        "p95": 2.9228,
+        "max": 3.0512
+      },
+      "decision_to_visible_ms": {
+        "n": 59,
+        "p50": 10.5057,
+        "p95": 20.1864,
+        "max": 21.6671
+      },
+      "queue_and_encoding_ms": {
+        "n": 58,
+        "p50": 0.1806,
+        "p95": 0.2571,
+        "max": 0.3074
+      }
+    }
+  },
+  "input_hash": "6ac9c5be1b5e40f75667771f341ea2be86951ccb710c29f2282141d43cbc1f0c"
+}
+
+$ short/visibility.py results/short-1215145844-c3t
+8 edges across policies, visible before next: 8
+
+$ short/resources.py results/short-1215145844-c3t
+{'method': 'tel', 'inputs': 400, 'body_bytes': 19775, 'sender_eth0_tx': 77519, 'sender_cpu_ms': 138.582902, 'receiver_cpu_ms': 101.046005, 'sender_maxrss_kib': 24444, 'receiver_maxrss_kib': 35104, 'steady': {'inputs': 300, 'body_bytes': 7305, 'sender_eth0_tx': 26309, 'sender_cpu_ms': 87.537415, 'receiver_cpu_ms': 50.495461}}
+
+$ short/run.py results/short-batch-1215145844/c3f.json
+results/short-1215145844-c3f
+running short-1215145844-c3f
+
+$ short/audit.py results/short-1215145844-c3f
+{
+  "run": "short-1215145844-c3f",
+  "inputs": 400,
+  "warmup_s": 24.749976757,
+  "near": 72,
+  "interval_ms": {
+    "n": 399,
+    "p50": 250.003,
+    "p95": 250.2297,
+    "max": 251.0869
+  },
+  "crossings": 8,
+  "methods": {
+    "full": {
+      "stored": 400,
+      "post_warmup": 300,
+      "cr": 0.0,
+      "body_bytes": 37601,
+      "delayed": [],
+      "onset_ms": {
+        "n": 4,
+        "p50": 15.2892,
+        "p95": 17.2212,
+        "max": 17.4512
+      },
+      "recovery_ms": {
+        "n": 4,
+        "p50": 13.5804,
+        "p95": 19.961,
+        "max": 20.5904
+      },
+      "immediate_ms": {
+        "n": 300,
+        "p50": 12.025,
+        "p95": 21.1493,
+        "max": 53.9172
+      },
+      "late_ms": {
+        "n": 0
+      },
+      "near_smape": 0.0,
+      "near_no_late": 0.0,
+      "decision_to_ack_ms": {
+        "n": 300,
+        "p50": 1.7924,
+        "p95": 3.0029,
+        "max": 38.0286
+      },
+      "decision_to_visible_ms": {
+        "n": 300,
+        "p50": 12.0124,
+        "p95": 21.1404,
+        "max": 53.9066
+      },
+      "queue_and_encoding_ms": {
+        "n": 300,
+        "p50": 0.1708,
+        "p95": 0.2934,
+        "max": 1.4098
+      }
+    }
+  },
+  "input_hash": "4488d4681918dcb7eab8aa3e0ba0badbc6cc87fdf18ab26ee53011a7595794c4"
+}
+
+$ short/visibility.py results/short-1215145844-c3f
+8 edges across policies, visible before next: 8
+
+$ short/resources.py results/short-1215145844-c3f
+{'method': 'full', 'inputs': 400, 'body_bytes': 50071, 'sender_eth0_tx': 206005, 'sender_cpu_ms': 282.359733, 'receiver_cpu_ms': 323.173954, 'sender_maxrss_kib': 23852, 'receiver_maxrss_kib': 35568, 'steady': {'inputs': 300, 'body_bytes': 37601, 'sender_eth0_tx': 154399, 'sender_cpu_ms': 230.168101, 'receiver_cpu_ms': 267.967303}}
+
+$ short/run.py results/short-batch-1215145844/c3g.json
+results/short-1215145844-c3g
+running short-1215145844-c3g
+
+$ short/audit.py results/short-1215145844-c3g
+{
+  "run": "short-1215145844-c3g",
+  "inputs": 400,
+  "warmup_s": 24.750003205,
+  "near": 72,
+  "interval_ms": {
+    "n": 399,
+    "p50": 250.0002,
+    "p95": 250.1626,
+    "max": 250.5746
+  },
+  "crossings": 8,
+  "methods": {
+    "guard": {
+      "stored": 84,
+      "post_warmup": 64,
+      "cr": 78.66666666666666,
+      "body_bytes": 8018,
+      "delayed": [],
+      "onset_ms": {
+        "n": 4,
+        "p50": 14.6539,
+        "p95": 18.6665,
+        "max": 19.1074
+      },
+      "recovery_ms": {
+        "n": 4,
+        "p50": 9.7281,
+        "p95": 14.1969,
+        "max": 14.4344
+      },
+      "immediate_ms": {
+        "n": 64,
+        "p50": 12.2538,
+        "p95": 20.5421,
+        "max": 21.8662
+      },
+      "late_ms": {
+        "n": 0
+      },
+      "near_smape": 2.32672,
+      "near_no_late": 2.32672,
+      "decision_to_ack_ms": {
+        "n": 64,
+        "p50": 1.8407,
+        "p95": 3.0643,
+        "max": 4.0235
+      },
+      "decision_to_visible_ms": {
+        "n": 64,
+        "p50": 12.2311,
+        "p95": 20.5216,
+        "max": 21.8456
+      },
+      "queue_and_encoding_ms": {
+        "n": 64,
+        "p50": 0.1837,
+        "p95": 0.2926,
+        "max": 0.4431
+      }
+    }
+  },
+  "input_hash": "fc00c8ddac0b9d7e39ccee201b3f3cef2fbc795c05cd5ba6fd243e0c88edd303"
+}
+
+$ short/visibility.py results/short-1215145844-c3g
+8 edges across policies, visible before next: 8
+
+$ short/resources.py results/short-1215145844-c3g
+{'method': 'guard', 'inputs': 400, 'body_bytes': 10511, 'sender_eth0_tx': 43683, 'sender_cpu_ms': 104.316142, 'receiver_cpu_ms': 71.091227, 'sender_maxrss_kib': 24072, 'receiver_maxrss_kib': 35004, 'steady': {'inputs': 300, 'body_bytes': 8018, 'sender_eth0_tx': 33136, 'sender_cpu_ms': 83.394356, 'receiver_cpu_ms': 57.964051}}

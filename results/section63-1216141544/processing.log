@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/usr/mywork/telsift-e2e/section63/performance.py", line 77, in <module>
+    if __name__=='__main__':main(sys.argv[1])
+                            ~~~~^^^^^^^^^^^^^
+  File "/usr/mywork/telsift-e2e/section63/performance.py", line 53, in main
+    msgs,_,_=encode_wire(full,scale_override=scale,include_raw=False)
+    ^^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 2)

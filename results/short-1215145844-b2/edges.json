@@ -1,0 +1,902 @@
+[
+  {
+    "method": "full",
+    "idx": 139,
+    "edge": "onset",
+    "observed": 1797320485220605555,
+    "visible": 1797320485235451390,
+    "latency_ms": 14.845835,
+    "latest_at_first_hit": 139,
+    "before_next": true
+  },
+  {
+    "method": "full",
+    "idx": 147,
+    "edge": "recovery",
+    "observed": 1797320487220512418,
+    "visible": 1797320487225407542,
+    "latency_ms": 4.895124,
+    "latest_at_first_hit": 147,
+    "before_next": true
+  },
+  {
+    "method": "full",
+    "idx": 155,
+    "edge": "onset",
+    "observed": 1797320489220673293,
+    "visible": 1797320489233481985,
+    "latency_ms": 12.808692,
+    "latest_at_first_hit": 155,
+    "before_next": true
+  },
+  {
+    "method": "full",
+    "idx": 161,
+    "edge": "recovery",
+    "observed": 1797320490720545920,
+    "visible": 1797320490739043603,
+    "latency_ms": 18.497683,
+    "latest_at_first_hit": 161,
+    "before_next": true
+  },
+  {
+    "method": "full",
+    "idx": 169,
+    "edge": "onset",
+    "observed": 1797320492720557881,
+    "visible": 1797320492726716271,
+    "latency_ms": 6.15839,
+    "latest_at_first_hit": 169,
+    "before_next": true
+  },
+  {
+    "method": "full",
+    "idx": 175,
+    "edge": "recovery",
+    "observed": 1797320494220661342,
+    "visible": 1797320494235364704,
+    "latency_ms": 14.703362,
+    "latest_at_first_hit": 175,
+    "before_next": true
+  },
+  {
+    "method": "full",
+    "idx": 196,
+    "edge": "onset",
+    "observed": 1797320499470689552,
+    "visible": 1797320499475505556,
+    "latency_ms": 4.816004,
+    "latest_at_first_hit": 196,
+    "before_next": true
+  },
+  {
+    "method": "full",
+    "idx": 222,
+    "edge": "recovery",
+    "observed": 1797320505970676843,
+    "visible": 1797320505981322652,
+    "latency_ms": 10.645809,
+    "latest_at_first_hit": 222,
+    "before_next": true
+  },
+  {
+    "method": "full",
+    "idx": 276,
+    "edge": "onset",
+    "observed": 1797320519470896604,
+    "visible": 1797320519473657948,
+    "latency_ms": 2.761344,
+    "latest_at_first_hit": 276,
+    "before_next": true
+  },
+  {
+    "method": "full",
+    "idx": 284,
+    "edge": "recovery",
+    "observed": 1797320521470748454,
+    "visible": 1797320521480993039,
+    "latency_ms": 10.244585,
+    "latest_at_first_hit": 284,
+    "before_next": true
+  },
+  {
+    "method": "full",
+    "idx": 291,
+    "edge": "onset",
+    "observed": 1797320523221330650,
+    "visible": 1797320523227234143,
+    "latency_ms": 5.903493,
+    "latest_at_first_hit": 291,
+    "before_next": true
+  },
+  {
+    "method": "full",
+    "idx": 299,
+    "edge": "recovery",
+    "observed": 1797320525220653822,
+    "visible": 1797320525235921860,
+    "latency_ms": 15.268038,
+    "latest_at_first_hit": 299,
+    "before_next": true
+  },
+  {
+    "method": "full",
+    "idx": 306,
+    "edge": "onset",
+    "observed": 1797320526970606484,
+    "visible": 1797320526983390074,
+    "latency_ms": 12.78359,
+    "latest_at_first_hit": 306,
+    "before_next": true
+  },
+  {
+    "method": "full",
+    "idx": 312,
+    "edge": "recovery",
+    "observed": 1797320528470683569,
+    "visible": 1797320528492190278,
+    "latency_ms": 21.506709,
+    "latest_at_first_hit": 312,
+    "before_next": true
+  },
+  {
+    "method": "full",
+    "idx": 333,
+    "edge": "onset",
+    "observed": 1797320533720558513,
+    "visible": 1797320533734626384,
+    "latency_ms": 14.067871,
+    "latest_at_first_hit": 333,
+    "before_next": true
+  },
+  {
+    "method": "full",
+    "idx": 357,
+    "edge": "recovery",
+    "observed": 1797320539720538614,
+    "visible": 1797320539741467658,
+    "latency_ms": 20.929044,
+    "latest_at_first_hit": 357,
+    "before_next": true
+  },
+  {
+    "method": "full",
+    "idx": 421,
+    "edge": "onset",
+    "observed": 1797320555720658130,
+    "visible": 1797320555727970106,
+    "latency_ms": 7.311976,
+    "latest_at_first_hit": 421,
+    "before_next": true
+  },
+  {
+    "method": "full",
+    "idx": 429,
+    "edge": "recovery",
+    "observed": 1797320557720722855,
+    "visible": 1797320557735122236,
+    "latency_ms": 14.399381,
+    "latest_at_first_hit": 429,
+    "before_next": true
+  },
+  {
+    "method": "full",
+    "idx": 436,
+    "edge": "onset",
+    "observed": 1797320559470599422,
+    "visible": 1797320559481483658,
+    "latency_ms": 10.884236,
+    "latest_at_first_hit": 436,
+    "before_next": true
+  },
+  {
+    "method": "full",
+    "idx": 448,
+    "edge": "recovery",
+    "observed": 1797320562470585954,
+    "visible": 1797320562474790850,
+    "latency_ms": 4.204896,
+    "latest_at_first_hit": 448,
+    "before_next": true
+  },
+  {
+    "method": "full",
+    "idx": 470,
+    "edge": "onset",
+    "observed": 1797320567970620767,
+    "visible": 1797320567975929259,
+    "latency_ms": 5.308492,
+    "latest_at_first_hit": 470,
+    "before_next": true
+  },
+  {
+    "method": "full",
+    "idx": 501,
+    "edge": "recovery",
+    "observed": 1797320575720971658,
+    "visible": 1797320575732347383,
+    "latency_ms": 11.375725,
+    "latest_at_first_hit": 501,
+    "before_next": true
+  },
+  {
+    "method": "full",
+    "idx": 561,
+    "edge": "onset",
+    "observed": 1797320590720908931,
+    "visible": 1797320590740147526,
+    "latency_ms": 19.238595,
+    "latest_at_first_hit": 561,
+    "before_next": true
+  },
+  {
+    "method": "full",
+    "idx": 569,
+    "edge": "recovery",
+    "observed": 1797320592721150140,
+    "visible": 1797320592729192034,
+    "latency_ms": 8.041894,
+    "latest_at_first_hit": 569,
+    "before_next": true
+  },
+  {
+    "method": "full",
+    "idx": 576,
+    "edge": "onset",
+    "observed": 1797320594471002572,
+    "visible": 1797320594478816521,
+    "latency_ms": 7.813949,
+    "latest_at_first_hit": 576,
+    "before_next": true
+  },
+  {
+    "method": "full",
+    "idx": 584,
+    "edge": "recovery",
+    "observed": 1797320596471042200,
+    "visible": 1797320596487532281,
+    "latency_ms": 16.490081,
+    "latest_at_first_hit": 584,
+    "before_next": true
+  },
+  {
+    "method": "full",
+    "idx": 588,
+    "edge": "onset",
+    "observed": 1797320597470994433,
+    "visible": 1797320597491702530,
+    "latency_ms": 20.708097,
+    "latest_at_first_hit": 588,
+    "before_next": true
+  },
+  {
+    "method": "full",
+    "idx": 596,
+    "edge": "recovery",
+    "observed": 1797320599471008855,
+    "visible": 1797320599481454840,
+    "latency_ms": 10.445985,
+    "latest_at_first_hit": 596,
+    "before_next": true
+  },
+  {
+    "method": "full",
+    "idx": 617,
+    "edge": "onset",
+    "observed": 1797320604721150017,
+    "visible": 1797320604725359300,
+    "latency_ms": 4.209283,
+    "latest_at_first_hit": 617,
+    "before_next": true
+  },
+  {
+    "method": "full",
+    "idx": 641,
+    "edge": "recovery",
+    "observed": 1797320610720595442,
+    "visible": 1797320610733541843,
+    "latency_ms": 12.946401,
+    "latest_at_first_hit": 641,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 139,
+    "edge": "onset",
+    "observed": 1797320485220605555,
+    "visible": 1797320485235451390,
+    "latency_ms": 14.845835,
+    "latest_at_first_hit": 139,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 147,
+    "edge": "recovery",
+    "observed": 1797320487220512418,
+    "visible": 1797320487225407542,
+    "latency_ms": 4.895124,
+    "latest_at_first_hit": 147,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 155,
+    "edge": "onset",
+    "observed": 1797320489220673293,
+    "visible": 1797320489233481985,
+    "latency_ms": 12.808692,
+    "latest_at_first_hit": 155,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 161,
+    "edge": "recovery",
+    "observed": 1797320490720545920,
+    "visible": 1797320490739043603,
+    "latency_ms": 18.497683,
+    "latest_at_first_hit": 161,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 169,
+    "edge": "onset",
+    "observed": 1797320492720557881,
+    "visible": 1797320492726716271,
+    "latency_ms": 6.15839,
+    "latest_at_first_hit": 169,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 175,
+    "edge": "recovery",
+    "observed": 1797320494220661342,
+    "visible": 1797320494235364704,
+    "latency_ms": 14.703362,
+    "latest_at_first_hit": 175,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 196,
+    "edge": "onset",
+    "observed": 1797320499470689552,
+    "visible": 1797320499475505556,
+    "latency_ms": 4.816004,
+    "latest_at_first_hit": 196,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 222,
+    "edge": "recovery",
+    "observed": 1797320505970676843,
+    "visible": 1797320505981322652,
+    "latency_ms": 10.645809,
+    "latest_at_first_hit": 222,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 276,
+    "edge": "onset",
+    "observed": 1797320519470896604,
+    "visible": 1797320519473657948,
+    "latency_ms": 2.761344,
+    "latest_at_first_hit": 276,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 284,
+    "edge": "recovery",
+    "observed": 1797320521470748454,
+    "visible": 1797320521480993039,
+    "latency_ms": 10.244585,
+    "latest_at_first_hit": 284,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 291,
+    "edge": "onset",
+    "observed": 1797320523221330650,
+    "visible": 1797320523227234143,
+    "latency_ms": 5.903493,
+    "latest_at_first_hit": 291,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 299,
+    "edge": "recovery",
+    "observed": 1797320525220653822,
+    "visible": 1797320525235921860,
+    "latency_ms": 15.268038,
+    "latest_at_first_hit": 299,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 306,
+    "edge": "onset",
+    "observed": 1797320526970606484,
+    "visible": 1797320526983390074,
+    "latency_ms": 12.78359,
+    "latest_at_first_hit": 306,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 312,
+    "edge": "recovery",
+    "observed": 1797320528470683569,
+    "visible": 1797320528492190278,
+    "latency_ms": 21.506709,
+    "latest_at_first_hit": 312,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 333,
+    "edge": "onset",
+    "observed": 1797320533720558513,
+    "visible": 1797320533734626384,
+    "latency_ms": 14.067871,
+    "latest_at_first_hit": 333,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 357,
+    "edge": "recovery",
+    "observed": 1797320539720538614,
+    "visible": 1797320539741467658,
+    "latency_ms": 20.929044,
+    "latest_at_first_hit": 357,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 421,
+    "edge": "onset",
+    "observed": 1797320555720658130,
+    "visible": 1797320555727970106,
+    "latency_ms": 7.311976,
+    "latest_at_first_hit": 421,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 429,
+    "edge": "recovery",
+    "observed": 1797320557720722855,
+    "visible": 1797320557735122236,
+    "latency_ms": 14.399381,
+    "latest_at_first_hit": 429,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 436,
+    "edge": "onset",
+    "observed": 1797320559470599422,
+    "visible": 1797320559481483658,
+    "latency_ms": 10.884236,
+    "latest_at_first_hit": 436,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 448,
+    "edge": "recovery",
+    "observed": 1797320562470585954,
+    "visible": 1797320562474790850,
+    "latency_ms": 4.204896,
+    "latest_at_first_hit": 448,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 470,
+    "edge": "onset",
+    "observed": 1797320567970620767,
+    "visible": 1797320567975929259,
+    "latency_ms": 5.308492,
+    "latest_at_first_hit": 470,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 501,
+    "edge": "recovery",
+    "observed": 1797320575720971658,
+    "visible": 1797320575732347383,
+    "latency_ms": 11.375725,
+    "latest_at_first_hit": 501,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 561,
+    "edge": "onset",
+    "observed": 1797320590720908931,
+    "visible": 1797320590740147526,
+    "latency_ms": 19.238595,
+    "latest_at_first_hit": 561,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 569,
+    "edge": "recovery",
+    "observed": 1797320592721150140,
+    "visible": 1797320592729192034,
+    "latency_ms": 8.041894,
+    "latest_at_first_hit": 569,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 576,
+    "edge": "onset",
+    "observed": 1797320594471002572,
+    "visible": 1797320594478816521,
+    "latency_ms": 7.813949,
+    "latest_at_first_hit": 576,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 584,
+    "edge": "recovery",
+    "observed": 1797320596471042200,
+    "visible": 1797320596487532281,
+    "latency_ms": 16.490081,
+    "latest_at_first_hit": 584,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 588,
+    "edge": "onset",
+    "observed": 1797320597470994433,
+    "visible": 1797320597491702530,
+    "latency_ms": 20.708097,
+    "latest_at_first_hit": 588,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 596,
+    "edge": "recovery",
+    "observed": 1797320599471008855,
+    "visible": 1797320599481454840,
+    "latency_ms": 10.445985,
+    "latest_at_first_hit": 596,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 617,
+    "edge": "onset",
+    "observed": 1797320604721150017,
+    "visible": 1797320604745475319,
+    "latency_ms": 24.325302,
+    "latest_at_first_hit": 617,
+    "before_next": true
+  },
+  {
+    "method": "guard",
+    "idx": 641,
+    "edge": "recovery",
+    "observed": 1797320610720595442,
+    "visible": 1797320610733541843,
+    "latency_ms": 12.946401,
+    "latest_at_first_hit": 641,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 139,
+    "edge": "onset",
+    "observed": 1797320485220605555,
+    "visible": 1797320485235451390,
+    "latency_ms": 14.845835,
+    "latest_at_first_hit": 139,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 147,
+    "edge": "recovery",
+    "observed": 1797320487220512418,
+    "visible": 1797320487225407542,
+    "latency_ms": 4.895124,
+    "latest_at_first_hit": 147,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 155,
+    "edge": "onset",
+    "observed": 1797320489220673293,
+    "visible": 1797320489233481985,
+    "latency_ms": 12.808692,
+    "latest_at_first_hit": 155,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 161,
+    "edge": "recovery",
+    "observed": 1797320490720545920,
+    "visible": 1797320490739043603,
+    "latency_ms": 18.497683,
+    "latest_at_first_hit": 161,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 169,
+    "edge": "onset",
+    "observed": 1797320492720557881,
+    "visible": 1797320492726716271,
+    "latency_ms": 6.15839,
+    "latest_at_first_hit": 169,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 175,
+    "edge": "recovery",
+    "observed": 1797320494220661342,
+    "visible": 1797320494235364704,
+    "latency_ms": 14.703362,
+    "latest_at_first_hit": 175,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 196,
+    "edge": "onset",
+    "observed": 1797320499470689552,
+    "visible": 1797320499475505556,
+    "latency_ms": 4.816004,
+    "latest_at_first_hit": 196,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 222,
+    "edge": "recovery",
+    "observed": 1797320505970676843,
+    "visible": 1797320505981322652,
+    "latency_ms": 10.645809,
+    "latest_at_first_hit": 222,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 276,
+    "edge": "onset",
+    "observed": 1797320519470896604,
+    "visible": 1797320519473657948,
+    "latency_ms": 2.761344,
+    "latest_at_first_hit": 276,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 284,
+    "edge": "recovery",
+    "observed": 1797320521470748454,
+    "visible": 1797320521480993039,
+    "latency_ms": 10.244585,
+    "latest_at_first_hit": 284,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 291,
+    "edge": "onset",
+    "observed": 1797320523221330650,
+    "visible": 1797320523227234143,
+    "latency_ms": 5.903493,
+    "latest_at_first_hit": 291,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 299,
+    "edge": "recovery",
+    "observed": 1797320525220653822,
+    "visible": 1797320525235921860,
+    "latency_ms": 15.268038,
+    "latest_at_first_hit": 299,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 306,
+    "edge": "onset",
+    "observed": 1797320526970606484,
+    "visible": 1797320526983390074,
+    "latency_ms": 12.78359,
+    "latest_at_first_hit": 306,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 312,
+    "edge": "recovery",
+    "observed": 1797320528470683569,
+    "visible": 1797320528492190278,
+    "latency_ms": 21.506709,
+    "latest_at_first_hit": 312,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 333,
+    "edge": "onset",
+    "observed": 1797320533720558513,
+    "visible": 1797320533734626384,
+    "latency_ms": 14.067871,
+    "latest_at_first_hit": 333,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 357,
+    "edge": "recovery",
+    "observed": 1797320539720538614,
+    "visible": 1797320539741467658,
+    "latency_ms": 20.929044,
+    "latest_at_first_hit": 357,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 421,
+    "edge": "onset",
+    "observed": 1797320555720658130,
+    "visible": 1797320555727970106,
+    "latency_ms": 7.311976,
+    "latest_at_first_hit": 421,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 429,
+    "edge": "recovery",
+    "observed": 1797320557720722855,
+    "visible": 1797320557735122236,
+    "latency_ms": 14.399381,
+    "latest_at_first_hit": 429,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 436,
+    "edge": "onset",
+    "observed": 1797320559470599422,
+    "visible": 1797320559481483658,
+    "latency_ms": 10.884236,
+    "latest_at_first_hit": 436,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 448,
+    "edge": "recovery",
+    "observed": 1797320562470585954,
+    "visible": 1797320562474790850,
+    "latency_ms": 4.204896,
+    "latest_at_first_hit": 448,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 470,
+    "edge": "onset",
+    "observed": 1797320567970620767,
+    "visible": 1797320567975929259,
+    "latency_ms": 5.308492,
+    "latest_at_first_hit": 470,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 501,
+    "edge": "recovery",
+    "observed": 1797320575720971658,
+    "visible": 1797320575732347383,
+    "latency_ms": 11.375725,
+    "latest_at_first_hit": 501,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 561,
+    "edge": "onset",
+    "observed": 1797320590720908931,
+    "visible": 1797320590740147526,
+    "latency_ms": 19.238595,
+    "latest_at_first_hit": 561,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 569,
+    "edge": "recovery",
+    "observed": 1797320592721150140,
+    "visible": 1797320592729192034,
+    "latency_ms": 8.041894,
+    "latest_at_first_hit": 569,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 576,
+    "edge": "onset",
+    "observed": 1797320594471002572,
+    "visible": 1797320594478816521,
+    "latency_ms": 7.813949,
+    "latest_at_first_hit": 576,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 584,
+    "edge": "recovery",
+    "observed": 1797320596471042200,
+    "visible": 1797320596487532281,
+    "latency_ms": 16.490081,
+    "latest_at_first_hit": 584,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 588,
+    "edge": "onset",
+    "observed": 1797320597470994433,
+    "visible": 1797320597491702530,
+    "latency_ms": 20.708097,
+    "latest_at_first_hit": 588,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 596,
+    "edge": "recovery",
+    "observed": 1797320599471008855,
+    "visible": 1797320599481454840,
+    "latency_ms": 10.445985,
+    "latest_at_first_hit": 596,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 617,
+    "edge": "onset",
+    "observed": 1797320604721150017,
+    "visible": 1797320604725359300,
+    "latency_ms": 4.209283,
+    "latest_at_first_hit": 617,
+    "before_next": true
+  },
+  {
+    "method": "tel",
+    "idx": 641,
+    "edge": "recovery",
+    "observed": 1797320610720595442,
+    "visible": 1797320610733541843,
+    "latency_ms": 12.946401,
+    "latest_at_first_hit": 641,
+    "before_next": true
+  }
+]

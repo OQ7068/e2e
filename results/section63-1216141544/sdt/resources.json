@@ -1,0 +1,17 @@
+{
+  "method": "sdt",
+  "inputs": 800,
+  "body_bytes": 32502,
+  "sender_eth0_tx": 134186,
+  "sender_cpu_ms": 280.61039,
+  "receiver_cpu_ms": 231.588195,
+  "sender_maxrss_kib": 25492,
+  "receiver_maxrss_kib": 34372,
+  "steady": {
+    "inputs": 700,
+    "body_bytes": 20032,
+    "sender_eth0_tx": 82622,
+    "sender_cpu_ms": 234.355735,
+    "receiver_cpu_ms": 180.236208
+  }
+}
