@@ -1,0 +1,7 @@
+PASS protocol digest and 31 input hashes, short ZIP member equality, index and minima source
+PASS a: points=400, unique send=db=watch=643, duplicates send/db/watch=0/0/0, late=1, open=False, windows=4, followup_s=100.017847
+PASS b1: points=800, unique send=db=watch=1246, duplicates send/db/watch=0/0/0, late=19, open=False, windows=8, followup_s=200.015318
+PASS b2: points=800, unique send=db=watch=1249, duplicates send/db/watch=0/0/0, late=21, open=True, windows=8, followup_s=200.017591
+PASS b3: points=800, unique send=db=watch=1250, duplicates send/db/watch=0/0/0, late=19, open=False, windows=8, followup_s=200.017232
+PASS all window boundaries, first argmins, times, values, co-batched immediate points, Full final completeness, subset monotonicity and delay nonnegativity.
+Censored and unknown method-window-cut rows incl. A and diagnostic: (0, 7)
