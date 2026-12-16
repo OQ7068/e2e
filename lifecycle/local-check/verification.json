@@ -1,0 +1,12 @@
+{
+  "mode": "local",
+  "uids": 9,
+  "samples": 3512,
+  "rows": 1642,
+  "edges": 340,
+  "late": 133,
+  "retirements": 9,
+  "tail_poll_errors": 31,
+  "final_states": 0,
+  "discovery_errors": 0
+}

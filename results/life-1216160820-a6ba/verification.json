@@ -1,0 +1,12 @@
+{
+  "mode": "kubernetes",
+  "uids": 9,
+  "samples": 3955,
+  "rows": 1775,
+  "edges": 387,
+  "late": 157,
+  "retirements": 9,
+  "tail_poll_errors": 0,
+  "final_states": 0,
+  "discovery_errors": 0
+}
